@@ -4,13 +4,14 @@
 
 <p align="center">จัดการไฟล์ ค้นหา และปรับแต่งแถบงานบน Windows 10 และ 11 ด้วยเมนูภาษาไทย</p>
 
-<p align="center"><a href="#thai">เปิดภาษาไทย</a> · <a href="#cloud">SharePoint และ Google Drive</a> · <a href="#tips">ฟีเจอร์น่าลอง</a> · <a href="#build">สร้างโปรแกรม</a> · <a href="README.md">English</a></p>
+<p align="center"><a href="#thai">เปิดภาษาไทย</a> · <a href="#cloud">SharePoint และ Google Drive</a> · <a href="#tips">ฟีเจอร์น่าลอง</a> · <a href="#build">สร้างโปรแกรม</a> · <a href="README.md">คู่มือฉบับเต็ม</a> · <a href="README.en.md">English</a></p>
 
 <p align="center"><a href="https://github.com/Wave879/WinRust/blob/main/SUPPORT-TH.md"><b>❤️ สนับสนุน WinRust รุ่นภาษาไทย</b></a> · <sub>ขณะนี้ยังไม่เปิดรับเงิน</sub></p>
 
 รุ่นนี้พัฒนาต่อจาก [WinRust v0.9.0 ของ HuhDept](https://github.com/HuhDept/WinRust/tree/v0.9.0) ในสาขา [`feature/thai-ui`](https://github.com/Wave879/WinRust/tree/feature/thai-ui) ของ Wave879 เพิ่มภาษาไทยในโปรแกรมต่าง ๆ ของ WinRust พร้อมปรับแถบด้านซ้ายของตัวจัดการไฟล์ให้เข้าถึงไลบรารีของทีมและดูพื้นที่บนคลาวด์ได้สะดวกขึ้น
 
-> [!IMPORTANT]
+> 📌 **ข้อสำคัญเกี่ยวกับรุ่นภาษาไทย**
+>
 > รุ่นภาษาไทยเผยแพร่เป็นซอร์สโค้ดในสาขานี้ หากต้องการใช้ฟีเจอร์ที่อธิบายด้านล่าง ให้[สร้างโปรแกรมจากสาขาภาษาไทย](#build) ปุ่มดาวน์โหลด WinRust.exe ในเอกสารต้นฉบับจะพาไปยังรุ่นของ HuhDept ซึ่งอาจมีฟีเจอร์ต่างกัน
 
 <a id="thai"></a>
@@ -77,7 +78,8 @@ powershell -ExecutionPolicy Bypass -File .\scripts\build-all.ps1
 
 ไฟล์ที่ได้คือ `target\release\plugin-launcher.exe` ดู[รายละเอียดการสร้างและทดสอบ](docs/agents/build-and-test.md) และ[รายการส่วนประกอบ](README.md#what-gets-installed) ก่อนเลือกติดตั้ง
 
-> [!WARNING]
+> ⚠️ **คำเตือนก่อนติดตั้ง**
+>
 > หากต้องการใช้เพียงตัวจัดการไฟล์ ให้เลือก `rust-explorer-app` เพื่อใช้คู่กับแถบงาน Windows เดิม การเลือกแทนที่ Explorer ติดตั้งแถบงาน หรือเปลี่ยนระบบค้นหา อาจเปลี่ยนเชลล์และบริการของ Windows ควรบันทึกงานและอ่านคำเตือนของแต่ละส่วนก่อนยืนยัน
 
 ## ขอบเขตการทดสอบ

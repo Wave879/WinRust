@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/logo.svg" alt="WinRust" width="120"></p>
 
-<h1 align="center">WinRust รุ่นภาษาไทย · Thai Edition</h1>
+<h1 align="center">WinRust รุ่นภาษาไทย</h1>
 
 <p align="center"><b>เมนูภาษาไทย · ไลบรารี SharePoint · โควตา Google Drive</b></p>
 
@@ -10,401 +10,497 @@
 
 > **WinRust รุ่นภาษาไทย** พัฒนาต่อจาก v0.9.0 เปิด **การตั้งค่าส่วนบุคคล → ภาษา → ภาษาที่แสดง** แล้วเลือก **ภาษาไทย** รุ่นนี้แยกไลบรารี SharePoint ที่ซิงก์ผ่าน OneDrive ไว้ในแถบด้านซ้าย และแสดงโควตา Google Drive ในไดรฟ์แบบสตรีมเมื่อจับคู่บัญชีได้
 >
-> This fork adds Thai across WinRust, a collapsible SharePoint section and Google Drive cloud quota display. [Build the Thai edition from source](README.th.md#build). The release badges and download links below belong to [upstream WinRust](https://github.com/HuhDept/WinRust).
+> [ดูวิธีสร้างโปรแกรมภาษาไทยจากซอร์สโค้ด](README.th.md#build) ป้ายรุ่นและลิงก์ดาวน์โหลดด้านล่างเป็นของ [WinRust ต้นฉบับ](https://github.com/HuhDept/WinRust)
 
-<p align="center"><b>Your Windows, minus the bloat.</b><br>The taskbar, File Explorer, file search and Task Manager rebuilt in Rust: native, tiny and fast.</p>
+<p align="center"><b>เลือกใช้เฉพาะส่วนที่คุณต้องการใน Windows</b><br>WinRust เขียนแถบงาน ตัวจัดการไฟล์ ระบบค้นหา และตัวจัดการงานขึ้นใหม่ด้วย Rust โปรแกรมมีขนาดเล็กและทำงานบน Windows โดยตรง</p>
 
 <p align="center">
-  <a href="https://github.com/HuhDept/WinRust/releases/latest"><img src="https://img.shields.io/github/v/release/HuhDept/WinRust?style=for-the-badge&logo=github&label=release&color=B7410E" alt="Latest release"></a>
-  <a href="https://github.com/HuhDept/WinRust/releases"><img src="https://img.shields.io/github/downloads/HuhDept/WinRust/total?style=for-the-badge&label=downloads&color=0078D4" alt="Downloads"></a>
+  <a href="https://github.com/HuhDept/WinRust/releases/latest"><img src="https://img.shields.io/github/v/release/HuhDept/WinRust?style=for-the-badge&logo=github&label=%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99&color=B7410E" alt="รุ่นล่าสุด"></a>
+  <a href="https://github.com/HuhDept/WinRust/releases"><img src="https://img.shields.io/github/downloads/HuhDept/WinRust/total?style=for-the-badge&label=%E0%B8%94%E0%B8%B2%E0%B8%A7%E0%B8%99%E0%B9%8C%E0%B9%82%E0%B8%AB%E0%B8%A5%E0%B8%94&color=0078D4" alt="ยอดดาวน์โหลด"></a>
   <a href="https://trendshift.io/repositories/364300?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-364300"><picture><source media="(prefers-color-scheme: dark)" srcset="https://trendshift.io/api/badge/trendshift/repositories/364300/daily?language=Rust&amp;theme=dark"><img src="https://trendshift.io/api/badge/trendshift/repositories/364300/daily?language=Rust" alt="WinRust | Trendshift" width="127" height="28"></picture></a>
-  <a href="https://github.com/HuhDept/WinRust/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/HuhDept/WinRust/build.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=build" alt="Build"></a>
-  <a href="https://discord.gg/5H4r7kBsxP"><img src="https://img.shields.io/badge/Discord-join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://github.com/HuhDept/WinRust/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/HuhDept/WinRust/build.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%B0" alt="สถานะการสร้างโปรแกรม"></a>
+  <a href="https://discord.gg/5H4r7kBsxP"><img src="https://img.shields.io/badge/Discord-%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="เข้าร่วม Discord"></a>
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078D4?style=flat-square" alt="Windows 10 | 11 x64">
-  <img src="https://img.shields.io/badge/made%20with-Rust-B7410E?style=flat-square&logo=rust&logoColor=white" alt="Rust">
-  <img src="https://img.shields.io/badge/no-.NET%20%C2%B7%20Electron-6E5494?style=flat-square" alt="No .NET, no Electron">
-  <img src="https://img.shields.io/badge/license-MIT%20%7C%20Apache--2.0-555?style=flat-square" alt="License">
-  <a href="https://github.com/HuhDept/WinRust/stargazers"><img src="https://img.shields.io/github/stars/HuhDept/WinRust?style=flat-square&logo=github&color=E3B341" alt="Stars"></a>
+  <img src="https://img.shields.io/badge/%E0%B8%9E%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%B2%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2-Rust-B7410E?style=flat-square&logo=rust&logoColor=white" alt="เขียนด้วย Rust">
+  <img src="https://img.shields.io/badge/%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%83%E0%B8%8A%E0%B9%89-.NET%20%C2%B7%20Electron-6E5494?style=flat-square" alt="ไม่ใช้ .NET หรือ Electron">
+  <img src="https://img.shields.io/badge/%E0%B8%AA%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%AD%E0%B8%99%E0%B8%B8%E0%B8%8D%E0%B8%B2%E0%B8%95-MIT%20%7C%20Apache--2.0-555?style=flat-square" alt="สัญญาอนุญาต">
+  <a href="https://github.com/HuhDept/WinRust/stargazers"><img src="https://img.shields.io/github/stars/HuhDept/WinRust?style=flat-square&logo=github&label=%E0%B8%94%E0%B8%B2%E0%B8%A7&color=E3B341" alt="ดาวบน GitHub"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/HuhDept/WinRust/releases/latest"><b>Download upstream WinRust.exe</b></a> ·
-  <a href="#install">Install</a> ·
-  <a href="#what-gets-installed">What's inside</a> ·
-  <a href="#benchmark">Benchmarks</a> ·
-  <a href="#community">Community</a> ·
+  <a href="https://github.com/HuhDept/WinRust/releases/latest"><b>ดาวน์โหลด WinRust.exe รุ่นต้นฉบับ</b></a> ·
+  <a href="#install">วิธีติดตั้ง</a> ·
+  <a href="#what-gets-installed">ส่วนประกอบ</a> ·
+  <a href="#benchmark">ผลทดสอบ</a> ·
+  <a href="#community">ชุมชน</a> ·
   <a href="https://discord.gg/5H4r7kBsxP">Discord</a> ·
-  <a href="CODE_SIGNING.md">Code signing policy</a>
+  <a href="CODE_SIGNING.th.md">นโยบายการลงลายเซ็นโค้ด</a>
 </p>
 
-<p align="center"><b>English</b> · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a> · <a href="README.ja.md">日本語</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.zh.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.ko.md">한국어</a> · <a href="README.fr.md">Français</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.th.md">ภาษาไทย</a></p>
+<p align="center"><b>ภาษาไทย</b> · <a href="README.en.md">English</a> · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a> · <a href="README.ja.md">日本語</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.zh.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.ko.md">한국어</a> · <a href="README.fr.md">Français</a> · <a href="README.tr.md">Türkçe</a></p>
 
-<p align="center"><img src="docs/screenshots/taskbar.webp" alt="WinRust desktop in the Normal style: Rust Explorer and Settings over a blue and orange wallpaper, with the bar along the bottom showing app icons, CPU and memory" width="100%"></p>
+<p align="center"><img src="docs/screenshots/taskbar.webp" alt="เดสก์ท็อป WinRust สไตล์ปกติ เปิดตัวจัดการไฟล์และการตั้งค่าไว้เหนือแถบงานที่แสดงไอคอนแอป การใช้ซีพียู และหน่วยความจำ" width="100%"></p>
 
-> [!WARNING]
-> **Read this first.** WinRust turns off Windows Search, hides the taskbar and can turn off Explorer as the shell. The exe is not code-signed, so SmartScreen will warn you. The installer tries to create a restore point first (Windows makes one only with System Protection on, at most once in 24 hours), so try it on a spare machine or a VM first.
+> ⚠️ **คำเตือนก่อนติดตั้ง**
 >
-> Download only from [GitHub Releases](https://github.com/HuhDept/WinRust/releases); `winrust.com` is not ours.
+> WinRust อาจปิด Windows Search ซ่อนแถบงานเดิม และเปลี่ยนโปรแกรมที่ดูแลเดสก์ท็อปแทน Explorer ขึ้นอยู่กับส่วนประกอบที่เลือก ไฟล์โปรแกรมยังไม่มีลายเซ็นดิจิทัล จึงอาจมีคำเตือนจาก SmartScreen
+>
+> ตัวติดตั้งจะพยายามสร้างจุดคืนค่าระบบก่อนเริ่ม แต่ Windows ต้องเปิดการป้องกันระบบไว้และอาจจำกัดการสร้างจุดคืนค่าไว้ที่หนึ่งครั้งใน 24 ชั่วโมง แนะนำให้ทดลองบนเครื่องสำรองหรือเครื่องเสมือนก่อน
+>
+> สำหรับรุ่นต้นฉบับ ให้ดาวน์โหลดจาก [หน้ารุ่นเผยแพร่บน GitHub](https://github.com/HuhDept/WinRust/releases) เท่านั้น เว็บไซต์ `winrust.com` ไม่ใช่เว็บไซต์ของโครงการ
 
-> [!IMPORTANT]
-> **AI training notice.** We do not allow Anthropic to train on WinRust or on anything we produce. This covers code, docs, issues, pull requests and comments. Read the full statement in [ANTHROPIC-AI-TRAINING-REFUSAL.md](ANTHROPIC-AI-TRAINING-REFUSAL.md).
+> 🟣 **ประกาศสำคัญเกี่ยวกับการฝึกโมเดล AI**
+>
+> ผู้พัฒนา WinRust ไม่อนุญาตให้ Anthropic ใช้ WinRust หรือผลงานใด ๆ ที่ผู้พัฒนาสร้างขึ้นเพื่อฝึกโมเดล ข้อห้ามนี้ครอบคลุมซอร์สโค้ด เอกสาร รายงานปัญหา คำขอรวมโค้ด และความคิดเห็น [อ่านประกาศฉบับเต็ม](ANTHROPIC-AI-TRAINING-REFUSAL.th.md)
 
 <details>
-<summary><b>Table of contents</b></summary>
+<summary><b>สารบัญ</b></summary>
 
-- [Why WinRust](#why-winrust)
-- [See it](#see-it)
-- [Install](#install)
-- [Antivirus warnings](#antivirus-warnings)
-- [Remove](#remove)
-- [What gets installed](#what-gets-installed)
-- [Styles](#styles)
-- [Benchmark](#benchmark)
-- [Community](#community)
-- [Star History](#star-history)
-- [Contributors](#contributors)
-- [For developers](#for-developers)
-- [WinRust Store](#winrust-store)
-- [License](#license)
+- [ทำไมต้องใช้ WinRust](#why-winrust)
+- [ตัวอย่างหน้าจอ](#see-it)
+- [วิธีติดตั้ง](#install)
+- [คำเตือนจากโปรแกรมป้องกันไวรัส](#antivirus-warnings)
+- [วิธีถอนการติดตั้ง](#remove)
+- [ส่วนประกอบและผลต่อ Windows](#what-gets-installed)
+- [สไตล์และการปรับแต่ง](#styles)
+- [ผลทดสอบประสิทธิภาพ](#benchmark)
+- [ชุมชนผู้ใช้](#community)
+- [ประวัติจำนวนดาวบน GitHub](#star-history)
+- [ผู้ร่วมพัฒนา](#contributors)
+- [สำหรับนักพัฒนา](#for-developers)
+- [ร้านแอป WinRust](#winrust-store)
+- [สัญญาอนุญาต](#license)
 
 </details>
 
-## Why WinRust
+<a id="why-winrust"></a>
 
-<p align="center"><b>185×</b> faster search · <b>46 MB</b> shell memory · <b>13</b> styles · <b>14</b> languages</p>
+## ทำไมต้องใช้ WinRust
+
+<p align="center">ค้นหาเร็วขึ้น <b>185 เท่า</b> · เชลล์ใช้หน่วยความจำ <b>46 MB</b> · <b>13</b> สไตล์ · <b>15</b> ภาษา</p>
 
 <table>
 <tr>
-<td width="33%" valign="top"><b>Fast</b><br>A folder window opens in 60 ms instead of 420 ms; a search over the whole C: drive takes 45 ms (<a href="#benchmark">measurements</a>).</td>
-<td width="33%" valign="top"><b>Light</b><br>The whole shell takes 46 MB of memory; explorer.exe took 366 MB.</td>
-<td width="33%" valign="top"><b>Native</b><br>Small Win32 programs: no .NET, no Electron.</td>
+<td width="33%" valign="top"><b>เปิดและค้นหาไฟล์ได้เร็ว</b><br>ในการทดสอบของโครงการ หน้าต่างโฟลเดอร์เปิดใน 60 มิลลิวินาที เทียบกับเดิม 420 มิลลิวินาที ค้นหาทั้งไดรฟ์ C: ใช้ 45 มิลลิวินาที <a href="#benchmark">ดูวิธีวัดผล</a></td>
+<td width="33%" valign="top"><b>ใช้หน่วยความจำน้อย</b><br>เชลล์ทั้งชุดใช้หน่วยความจำ 46 MB ในการทดสอบเดียวกับที่ explorer.exe ใช้ 366 MB</td>
+<td width="33%" valign="top"><b>ทำงานบน Windows โดยตรง</b><br>โปรแกรม Win32 ขนาดเล็ก ใช้งานได้โดยไม่ต้องติดตั้ง .NET หรือ Electron</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><b>Reversible</b><br>Every value is saved before it changes and put back on uninstall. One button removes everything.</td>
-<td width="33%" valign="top"><b>Yours</b><br>Thirteen styles plus saved looks, including the Liquid Glass Oxid dock (BETA), any colour, the bar on any edge, 14 languages.</td>
-<td width="33%" valign="top"><b>Together</b><br>Help, ideas and setups in English and Russian on <a href="https://discord.gg/5H4r7kBsxP">Discord</a>.</td>
+<td width="33%" valign="top"><b>คืนค่าได้</b><br>ตัวติดตั้งบันทึกค่าเดิมก่อนแก้ไขและคืนค่าเมื่อถอนการติดตั้ง มีปุ่มถอนทั้งชุด ยกเว้นรายการที่ระบุว่าลบถาวร</td>
+<td width="33%" valign="top"><b>ปรับให้เข้ากับคุณ</b><br>เลือกได้ 13 สไตล์ รวมถึง Dock กระจกแบบ Oxid รุ่นทดลอง เลือกสีและตำแหน่งแถบงานได้ทุกขอบจอ บันทึกรูปแบบของตัวเอง และเลือกได้ 15 ภาษา</td>
+<td width="33%" valign="top"><b>แลกเปลี่ยนกับชุมชน</b><br>ถามวิธีใช้งาน เสนอไอเดีย และแชร์หน้าตาเดสก์ท็อปเป็นภาษาอังกฤษหรือรัสเซียใน <a href="https://discord.gg/5H4r7kBsxP">Discord</a></td>
 </tr>
 </table>
 
-## See it
+<a id="see-it"></a>
+
+## ตัวอย่างหน้าจอ
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="docs/screenshots/explorer.webp" alt="Rust Explorer in the Normal theme showing tabs, Quick Access, drives and the WinRustDemo folder"><br><sub><b>Rust Explorer</b> · Tabs, Quick Access and a tidy project folder</sub></td>
-<td width="50%" valign="top"><img src="docs/screenshots/task-manager.webp" alt="WinRust Task Manager Performance page with CPU graph, memory, disks, Ethernet and GPU in the Normal theme"><br><sub><b>Task Manager</b> · Performance page with CPU, memory, disks, Ethernet and GPU</sub></td>
+<td width="50%" valign="top"><img src="docs/screenshots/explorer.webp" alt="ตัวจัดการไฟล์ธีมปกติ แสดงแท็บ การเข้าถึงด่วน ไดรฟ์ และโฟลเดอร์ WinRustDemo"><br><sub><b>ตัวจัดการไฟล์</b> · สลับแท็บ เปิดรายการที่ใช้บ่อย และจัดระเบียบโฟลเดอร์โครงการ</sub></td>
+<td width="50%" valign="top"><img src="docs/screenshots/task-manager.webp" alt="กราฟการใช้ทรัพยากรในหน้าประสิทธิภาพของตัวจัดการงาน"><br><sub><b>ตัวจัดการงาน</b> · ติดตามซีพียู หน่วยความจำ ดิสก์ เครือข่ายอีเทอร์เน็ต และจีพียู</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="docs/screenshots/settings.webp" alt="WinRust Settings Display & System overview with sidebar navigation and cards for Display, Sound, Power & storage, Network, Windows Update and Security"><br><sub><b>Settings</b> · Sidebar navigation and Display &amp; System overview</sub></td>
-<td width="50%" valign="top"><img src="docs/screenshots/personalization.webp" alt="The Personalization page of WinRust Settings with previews of all 13 styles"><br><sub><b>Personalization</b> · All 13 styles, your own colors, the language</sub></td>
+<td width="50%" valign="top"><img src="docs/screenshots/settings.webp" alt="หน้าภาพรวมการตั้งค่าจอภาพ เสียง พลังงาน พื้นที่จัดเก็บ เครือข่าย การอัปเดต และความปลอดภัย"><br><sub><b>การตั้งค่า</b> · เลือกหมวดจากแถบด้านข้างและดูภาพรวมของจอแสดงผลกับระบบ</sub></td>
+<td width="50%" valign="top"><img src="docs/screenshots/personalization.webp" alt="ตัวอย่างทั้ง 13 สไตล์ในหน้าการตั้งค่าส่วนบุคคล"><br><sub><b>การตั้งค่าส่วนบุคคล</b> · เลือกสไตล์ สี และภาษาที่แสดง</sub></td>
 </tr>
 </table>
 
-## Install
+<a id="install"></a>
 
-1. Download `WinRust.exe` from the [latest release](https://github.com/HuhDept/WinRust/releases/latest) (Windows 10/11, x64).
-2. Run it as administrator.
-3. The window is a small desktop: every window on it, and the taskbar, is a component. Click the ones you want and press **Install**. On a system without WinRust, disk analysis, the photo viewer and Settings are already picked: they replace and remove nothing in Windows. Click an installed component to remove it. Before anything in Windows is replaced or removed, the installer says what will change and asks. Components are installed in the right order; one that fails or is skipped does not stop the others, and each window shows its own result at the end.
+## วิธีติดตั้ง
 
-**Try first:** with nothing installed, the window has **Try for 15 minutes without installing**: the bar, Start and quick settings run from a temporary folder, then close and the Windows taskbar comes back. Nothing is installed.
+1. หากต้องการใช้รุ่นต้นฉบับบน Windows 10 หรือ 11 แบบ x64 ให้ดาวน์โหลด `WinRust.exe` จาก[รุ่นเผยแพร่ล่าสุด](https://github.com/HuhDept/WinRust/releases/latest) สำหรับรุ่นภาษาไทย ให้ทำตาม[วิธีสร้างโปรแกรมรุ่นไทย](https://github.com/Wave879/WinRust/blob/feature/thai-ui/README.th.md#build)
+2. เปิดตัวติดตั้งด้วยสิทธิ์ผู้ดูแลระบบ
+3. หน้าต่างติดตั้งจำลองเดสก์ท็อปขนาดย่อ แต่ละหน้าต่างและแถบงานแทนส่วนประกอบหนึ่งตัว คลิกตัวที่ต้องการแล้วกด **ติดตั้ง** หากเครื่องยังไม่มี WinRust โปรแกรมจะเลือกเครื่องมือวิเคราะห์ดิสก์ ตัวดูภาพ และการตั้งค่าไว้ให้ก่อน ทั้งสามตัวใช้แยกจากส่วนเดิมของ Windows ได้
+
+หากต้องการถอนส่วนประกอบ ให้คลิกตัวที่ติดตั้งแล้ว ก่อนแทนที่หรือลบส่วนใดของ Windows ตัวติดตั้งจะแจ้งผลกระทบและขอคำยืนยัน จากนั้นจะติดตั้งตามลำดับที่เหมาะสม หากบางรายการถูกข้ามหรือไม่สำเร็จ รายการอื่นยังทำต่อได้ เมื่อเสร็จแล้วแต่ละหน้าต่างจะแสดงผลของตัวเอง
+
+**ทดลองก่อนติดตั้ง** หากยังไม่ได้ติดตั้งส่วนประกอบใด ให้เลือก **ทดลองใช้ 15 นาทีโดยไม่ติดตั้ง** แถบงาน เมนูเริ่ม และการตั้งค่าด่วนจะทำงานจากโฟลเดอร์ชั่วคราว เมื่อหมดเวลาโปรแกรมจะปิดและแถบงาน Windows จะกลับมา
 
 <details>
-<summary><b>Updates, language, and more install notes</b></summary>
+<summary><b>การอัปเดต ภาษา และข้อมูลเพิ่มเติมเกี่ยวกับการติดตั้ง</b></summary>
 
-Windows Search is optional: on a stripped Windows (for example a debloated LTSC image without the Windows Search service) that step is skipped with a warning instead of failing the install.
+หากเครื่องไม่มีบริการ Windows Search เช่น Windows LTSC ที่ตัดบริการนี้ออก ตัวติดตั้งจะแจ้งเตือน ข้ามขั้นตอนดังกล่าว และติดตั้งส่วนอื่นต่อ
 
-If UAC asks for **another administrator's** password, the per-user settings (startup entries, scheduled tasks, PowerShell profile, search permissions) still go to the user who is signed in, not to the administrator you typed. If the installer cannot tell who that is, it stops before changing anything.
+หากหน้าต่างควบคุมบัญชีผู้ใช้ (UAC) ขอรหัสผ่านของ **ผู้ดูแลระบบอีกบัญชีหนึ่ง** การตั้งค่าเฉพาะผู้ใช้ยังคงมีผลกับบัญชีที่เข้าสู่ระบบอยู่ ทั้งรายการเริ่มต้น งานตามกำหนดเวลา โพรไฟล์ PowerShell และสิทธิ์ค้นหา หากระบุผู้ใช้ที่เข้าสู่ระบบไม่ได้ ตัวติดตั้งจะหยุดก่อนเปลี่ยนแปลงระบบ
 
-**Automatic updates:** after the first install, a `WinRust-update` scheduled task (runs as SYSTEM, no UAC prompt) checks the latest release at boot and hourly when online (and triggers `rs-du`’s 30-day quarantine purge in the background). It downloads the new `WinRust.exe` (and any program a release ships on its own), checks each file against a manifest signed with the project's key (a tampered or unsigned release is refused); the new `WinRust.exe` then replaces the installed programs that differ from the ones it carries. Only files that are already installed are replaced. A running program switches to the new version the next time it starts (sign-in or reboot). Log: `%ProgramData%\plugin-launcher\install.log` (`autoupdate:` lines). To turn it off, disable the `WinRust-update` task in Task Scheduler; **Remove WinRust** deletes it.
+**อัปเดตอัตโนมัติ** หลังติดตั้งครั้งแรก งาน `WinRust-update` จะทำงานในฐานะ SYSTEM โดยไม่มีหน้าต่าง UAC เพื่อตรวจรุ่นใหม่เมื่อเปิดเครื่องและทุกชั่วโมงขณะออนไลน์ งานนี้ยังเรียก `rs-du` ให้ล้างรายการที่กักกันไว้ครบ 30 วันในเบื้องหลัง
 
-**Latest merged builds:** every push to `main` uploads **`WinRust`** (x64) and **`WinRust-arm64`** artifacts under **Actions → `build`** if you want fixes before the next release.
+ระบบจะดาวน์โหลด `WinRust.exe` และโปรแกรมที่เผยแพร่แยก ตรวจสอบแต่ละไฟล์กับรายการกำกับที่ลงลายเซ็นด้วยกุญแจของโครงการ และปฏิเสธรุ่นที่ถูกแก้ไขหรือไม่มีลายเซ็น จากนั้นจะเปลี่ยนเฉพาะโปรแกรมที่ติดตั้งแล้วและต่างจากรุ่นใหม่ โปรแกรมที่เปิดอยู่จะใช้รุ่นใหม่เมื่อเริ่มครั้งถัดไป เช่น เมื่อเข้าสู่ระบบหรือรีสตาร์ต
 
-**Manual update:** download the new `WinRust.exe` from the releases page, run it as administrator and press **Update…** on the first page (shown when at least one installed component differs from the installer): components that differ are ticked, untick what should stay as it is and press **Update**. Your settings and the saved original Windows values stay.
+ดูบันทึกใน `%ProgramData%\plugin-launcher\install.log` ที่บรรทัดขึ้นต้นด้วย `autoupdate:` หากต้องการปิด ให้ปิดงาน `WinRust-update` ในตัวกำหนดเวลางาน การเลือก **ถอน WinRust** จะลบงานนี้ออก
 
-The installer has a language drop-down in the corner — English, Русский, 日本語, Português (Brasil), 简体中文, Čeština, Español, Deutsch, Français, Türkçe, 繁體中文（台灣）, 한국어, Українська, العربية, ภาษาไทย (a text without a translation shows in English); the same list sits behind the gear on the bar (**Bar settings → Language**), and rust-settings has it on its Personalization page (**Interface language**). The choice is stored in `%ProgramData%\WinRust\lang.txt` (`en`, `ru`, `ja`, `pt`, `zh`, `cs`, `es`, `de`, `fr`, `tr`, `zh-TW`, `ko`, `uk`, `ar`, `th`); every running WinRust program switches within a second, no restart needed (a window that builds some texts when it opens, such as menus or column headers, shows those in the new language the next time it opens).
+**ลองรุ่นพัฒนาล่าสุด** ในโครงการต้นฉบับ เมื่อกระบวนการสร้างบนสาขา `main` สำเร็จ จะมีไฟล์ `WinRust` (x64) และ `WinRust-arm64` ใน **Actions → build** สำหรับผู้ที่ต้องการลองการแก้ไขก่อนออกรุ่นถัดไป
+
+**อัปเดตด้วยตนเอง** ดาวน์โหลด `WinRust.exe` รุ่นใหม่ เปิดด้วยสิทธิ์ผู้ดูแลระบบ แล้วกด **อัปเดต…** ในหน้าแรก ปุ่มจะปรากฏเมื่อมีอย่างน้อยหนึ่งส่วนประกอบต่างจากรุ่นในตัวติดตั้ง โปรแกรมจะเลือกส่วนที่ต่างกันไว้ให้ นำเครื่องหมายออกจากรายการที่ต้องการคงไว้แล้วกด **อัปเดต** การตั้งค่าของคุณและค่าเดิมของ Windows ที่สำรองไว้จะยังอยู่
+
+**สำหรับผู้ใช้รุ่นไทย** การอัปเดตด้วยไฟล์ของโครงการต้นฉบับอาจเขียนทับคำแปลและฟีเจอร์เฉพาะของรุ่นไทย ตรวจสอบรุ่นก่อนยืนยัน
+
+**ภาษาที่แสดง** เลือกภาษาจากมุมหน้าต่างตัวติดตั้ง ไอคอนเฟืองบนแถบงานที่ **การตั้งค่าแถบงาน → ภาษา** หรือ **การตั้งค่าส่วนบุคคล → ภาษาที่แสดง** ใน `rust-settings` ข้อความที่ยังไม่มีคำแปลจะแสดงเป็นภาษาอังกฤษ
+
+สาขา `feature/thai-ui` มีภาษาอังกฤษ รัสเซีย ญี่ปุ่น โปรตุเกสบราซิล จีนตัวย่อ เช็ก สเปน เยอรมัน ฝรั่งเศส ตุรกี จีนตัวเต็ม เกาหลี ยูเครน อาหรับ และไทย [ดูตัวอย่างการเลือกภาษาไทย](README.th.md#thai)
+
+ภาษาที่เลือกจะบันทึกใน `%ProgramData%\WinRust\lang.txt` ใช้รหัส `en`, `ru`, `ja`, `pt`, `zh`, `cs`, `es`, `de`, `fr`, `tr`, `zh-TW`, `ko`, `uk`, `ar` หรือ `th` แอป WinRust ที่รองรับจะอ่านค่าใหม่ภายในประมาณหนึ่งวินาทีโดยไม่ต้องรีสตาร์ต เมนูหรือหัวคอลัมน์ที่สร้างตอนเปิดหน้าต่างอาจต้องปิดแล้วเปิดใหม่
 
 </details>
 
-## Antivirus warnings
+<a id="antivirus-warnings"></a>
 
-Some antivirus programs (Kaspersky, ESET, a few engines on VirusTotal) flag `WinRust.exe` or delete one of the programs it unpacks. These are heuristic guesses, not a known malware signature. WinRust looks suspicious to them because:
+## คำเตือนจากโปรแกรมป้องกันไวรัส
 
-- the exe is not code-signed yet;
-- it carries its programs inside one file and unpacks them while installing;
-- it does what a shell replacement has to do: starts its programs at sign-in through scheduled tasks, listens for Win-key shortcuts, stops Explorer and Windows Search.
+โปรแกรมป้องกันไวรัสบางตัว เช่น Kaspersky, ESET และเอนจินบางตัวใน VirusTotal อาจแจ้งเตือนเกี่ยวกับ `WinRust.exe` หรือลบไฟล์ที่ตัวติดตั้งแตกออกมา โครงการระบุว่าการตรวจจับจากรูปแบบพฤติกรรมอาจเกิดจากเหตุเหล่านี้
 
-To check what you downloaded:
+- ไฟล์โปรแกรมยังไม่มีลายเซ็นดิจิทัล
+- ตัวติดตั้งบรรจุโปรแกรมหลายตัวไว้ในไฟล์เดียวแล้วแตกไฟล์ระหว่างติดตั้ง
+- การทำงานแทนเชลล์ของ Windows ต้องเริ่มโปรแกรมผ่านงานตามกำหนดเวลาเมื่อเข้าสู่ระบบ รับแป้นลัดที่ใช้ปุ่ม Win และหยุด Explorer กับ Windows Search ตามส่วนที่เลือก
 
-- `Get-FileHash WinRust.exe` must match the hash in the same release's `manifest.txt` (signed with the project's key, the auto-updater checks the same file);
-- all the source is in this repository, and CI builds and tests every push.
+**วิธีตรวจสอบไฟล์ที่ดาวน์โหลด**
 
-If the installer says a file was removed, your antivirus took it: restore it from quarantine, and please report it to the vendor as a false positive (most have a web form for that).
+- เรียก `Get-FileHash WinRust.exe` แล้วเทียบผลกับค่าใน `manifest.txt` ของรุ่นเดียวกัน โครงการลงลายเซ็นรายการกำกับนี้ไว้ และระบบอัปเดตอัตโนมัติใช้ไฟล์เดียวกันตรวจสอบ
+- ตรวจซอร์สโค้ดในคลังนี้และผลการสร้างกับทดสอบอัตโนมัติของรุ่นที่เกี่ยวข้อง
 
-## Remove
+หากตัวติดตั้งแจ้งว่าไฟล์หาย ให้ตรวจประวัติการกักกันของโปรแกรมป้องกันไวรัสก่อน คืนไฟล์เมื่อยืนยันแหล่งที่มาและความถูกต้องได้แล้วเท่านั้น หากพบว่าเป็นการตรวจจับผิด ให้แจ้งผู้ผลิตผ่านแบบฟอร์มของผู้ผลิต
 
-- **Remove WinRust** on the installer's first page undoes everything: Windows Search, the taskbar, Explorer and the services come back.
-- Without the installer (for example, antivirus deleted it): **Settings → Apps → Installed apps → WinRust → Uninstall** does the same as Remove WinRust.
-- One plugin at a time: `plugin-launcher uninstall <plugin>` (see [Command line](#command-line)).
-- **If the screen is left without a taskbar or desktop:** press Ctrl+Alt+Del → Task Manager → Run new task → `explorer.exe`, then run the installer and press Remove WinRust.
+<a id="remove"></a>
 
-On uninstall, `rust-explorer` restores the service startup values and the svchost grouping threshold saved before installation. Services whose startup settings were changed also return to the running or stopped state recorded before the change. Older installs can only restore the values they saved.
+## วิธีถอนการติดตั้ง
 
-## What gets installed
+- เลือก **ถอน WinRust** ในหน้าแรกของตัวติดตั้งเพื่อคืน Windows Search แถบงาน Explorer และบริการที่เปลี่ยนไว้
+- หากไม่มีตัวติดตั้ง ให้เปิด **การตั้งค่า Windows → แอป → แอปที่ติดตั้ง → WinRust → ถอนการติดตั้ง** เพื่อถอนทั้งชุด
+- หากต้องการถอนทีละตัว ให้ใช้ `plugin-launcher uninstall <plugin>` ดู[วิธีใช้บรรทัดคำสั่ง](#command-line)
+- **ถ้าแถบงานหรือเดสก์ท็อปหายไป** กด Ctrl+Alt+Del → ตัวจัดการงาน → เรียกใช้งานใหม่ พิมพ์ `explorer.exe` แล้วเปิดตัวติดตั้งและเลือก **ถอน WinRust**
+
+เมื่อถอน `rust-explorer` โปรแกรมจะคืนค่าเริ่มต้นของบริการและเกณฑ์การรวมกลุ่ม svchost ตามที่บันทึกไว้ก่อนติดตั้ง รวมถึงสถานะทำงานหรือหยุดของบริการที่ถูกเปลี่ยนค่า รุ่นเก่าจะคืนได้เฉพาะข้อมูลที่สำรองไว้เท่านั้น
+
+<a id="what-gets-installed"></a>
+
+## ส่วนประกอบและผลต่อ Windows
 
 <details>
-<summary><b>rust-search</b> · File search over all NTFS drives, Alt+Space</summary>
+<summary><b>rust-search</b> · ค้นหาไฟล์ทุกไดรฟ์ NTFS ด้วย Alt+Space</summary>
 <br>
 
-With topbar, Win+R opens its Run mode: history, folder completion (Tab), Ctrl+Shift+Enter runs as administrator. Win+S and Win+Q open the search too. Instant rows above the files: a calculator (`2+2*2`, Enter copies), Windows tools and settings by name, `kill <name>` ends a program, the commands of your mods. The **mod store** is pinned at the top of Start (or type `mods`): community mods in the WinRust mod language (hotkeys, search commands, timers, reactions to windows / battery / clipboard, widgets on the bar, text expansions; sandboxed, with permissions shown before installing), marked **✓ Checked by a moderator** when reviewed and signed ([make your own](mods/README.md)). To keep folders out of the results, list them in `%APPDATA%\WinRust\search-exclude.txt`, one per line: `D:\Builds` (that folder and everything in it), `W:` (the whole drive) or `node_modules` (files or folders with that name anywhere); the next search uses the file. To stop indexing a drive, disable its `rs-search-<letter>` task in Task Scheduler (admin): reinstalling and updating keep it disabled. Search inside files with `text:phrase *.rs C:\folder` (extensions and folder are optional; default: your user profile): reads plain text, PDF and Office documents, recently changed files first. There is no background indexing: the first search reads the files and can take minutes (antivirus scans each one as it is opened), later ones take seconds. What it learned is kept in `%LOCALAPPDATA%\rs-search\content.bin` (a few hundred MB for hundreds of thousands of files).
+เมื่อใช้ร่วมกับแถบงาน WinRust กด **Win+R** เพื่อเปิดหน้าต่างเรียกใช้ ดูประวัติ กด Tab เพื่อเติมชื่อโฟลเดอร์ หรือ Ctrl+Shift+Enter เพื่อเรียกใช้ในฐานะผู้ดูแลระบบ กด **Win+S** หรือ **Win+Q** เพื่อเปิดการค้นหาได้เช่นกัน
 
-**What it changes in Windows:** Disables the Windows Search service, blocks SearchHost.exe, hides the taskbar search box
+เหนือผลการค้นหาไฟล์มีเครื่องคิดเลข ลองพิมพ์ `2+2*2` แล้วกด Enter เพื่อคัดลอกคำตอบ คุณยังค้นหาเครื่องมือและการตั้งค่า Windows ด้วยชื่อ ใช้ `kill <name>` เพื่อจบโปรแกรม หรือเรียกคำสั่งของม็อดได้
 
-</details>
+**ร้านม็อด** อยู่ด้านบนเมนูเริ่ม หรือพิมพ์ `mods` เพื่อเปิด ม็อดจากชุมชนเขียนด้วยภาษาม็อดของ WinRust ใช้สร้างแป้นลัด คำสั่งค้นหา ตัวจับเวลา วิดเจ็ต ข้อความย่อ และการตอบสนองต่อหน้าต่าง แบตเตอรี่ หรือคลิปบอร์ด ม็อดทำงานในพื้นที่แยกและแสดงสิทธิ์ที่ขอก่อนติดตั้ง ม็อดที่ตรวจสอบและลงลายเซ็นแล้วจะมีเครื่องหมาย **✓ ผ่านการตรวจสอบโดยผู้ดูแล** [ดูวิธีสร้างม็อด](mods/README.md)
 
-<details>
-<summary><b>rtaskmgr-win32</b> · Task Manager (Ctrl+Shift+Esc opens it)</summary>
-<br>
+**ยกเว้นตำแหน่งจากการค้นหา** ใส่รายการใน `%APPDATA%\WinRust\search-exclude.txt` บรรทัดละหนึ่งรายการ เช่น `D:\Builds` เพื่อยกเว้นทั้งโฟลเดอร์และไฟล์ข้างใน `W:` เพื่อยกเว้นทั้งไดรฟ์ หรือ `node_modules` เพื่อยกเว้นไฟล์หรือโฟลเดอร์ชื่อนี้ทุกตำแหน่ง มีผลในการค้นหาครั้งถัดไป หากต้องการหยุดสร้างดัชนีทั้งไดรฟ์ ให้ผู้ดูแลระบบปิดงาน `rs-search-<letter>` ในตัวกำหนดเวลางาน การติดตั้งใหม่และการอัปเดตจะคงสถานะปิดไว้
 
-**What it changes in Windows:** `taskmgr.exe` is redirected to it (the system file is untouched). Also installs the **rs-du** disk cleaner (its 30-day quarantine is purged in the background by the hourly update task, and `--restore` / `--purge` without a drive letter cover every drive). Settings also lets you turn off the confirmation before ending multiple processes or a process tree. The **Speed** page has opt-in, reversible switches: Game / Work profiles (stop background services, close launchers or sync apps, start them again; while Game is on, background programs that keep a CPU core busy get efficiency mode), clear the memory standby cache (now, or automatically while topbar runs), keep minimized programs quiet (efficiency mode and lower memory priority while topbar runs, full speed once a window is restored), block the Windows Start menu, widgets and Phone Link processes, one weekly `winget upgrade` instead of third-party updaters, Defender exclusions for build caches and game libraries, faster NTFS (no last-access times, no 8.3 names), an ad-blocking hosts file, less background work (Store apps kept out of the background, no peer-to-peer update sharing, no startup delay, Defender's scheduled scans at low priority), and turning off virtualization-based security / memory integrity (faster games, weaker kernel protection; asks first). **Startup** also lists logon/boot tasks and third-party auto-start services, with how much each slowed the last boots (Windows' own boot log). **What's slow** shows driver time (DPC/interrupts), hung windows, slow disk and boot times. Uninstall turns all of it back
+**ค้นหาข้อความในไฟล์** ลองใช้ `text:phrase *.rs C:\folder` จะละนามสกุลไฟล์หรือโฟลเดอร์ก็ได้ ค่าเริ่มต้นคือโฟลเดอร์ผู้ใช้ของคุณ โปรแกรมอ่านไฟล์ข้อความ PDF และเอกสาร Office โดยเริ่มจากไฟล์ที่แก้ไขล่าสุด ไม่มีการสร้างดัชนีเนื้อหาเบื้องหลัง ครั้งแรกอาจใช้เวลาหลายนาทีเพราะต้องอ่านไฟล์และโปรแกรมป้องกันไวรัสอาจสแกนแต่ละไฟล์ ครั้งถัดไปมักใช้เวลาเพียงไม่กี่วินาที ผลที่อ่านไว้จะเก็บใน `%LOCALAPPDATA%\rs-search\content.bin` อาจใช้พื้นที่หลายร้อย MB เมื่อมีไฟล์หลายแสนไฟล์
 
-</details>
-
-<details>
-<summary><b>topbar</b> · A Windows 11-style bar: windows, clock, volume, menus</summary>
-<br>
-
-Pop-up notifications without Explorer; Search, Task View and the gear can be hidden; a wide search field, text size and a touch keyboard button. New options: the app row centered; each bar showing only its monitor's windows; previews on click for several windows; PrtSc capturing a region; no Alt+Tab hover or store banner. A click on a notification shows its full text, and the network list has a VPN button. Since v0.8.7: snap preview while dragging, Win+arrows without Explorer, virtual desktops from the Task View button, apps' jump lists, files dropped on an app's button open in it, VPN tile and volume mixer in quick settings, a calendar under the island's date, a question before lock, sleep or shut down, optional Recycle Bin button and GPU widget, tray icon size and icon spacing. Win+Shift+S opens a toolbar: take an area, a window or the full screen, as a screenshot or a video; Win+Shift+R starts and ends a recording (MP4 with the computer's sound and, if you turn it on, the microphone, in `Videos\Screen Recordings`).
-
-**What it changes in Windows:** Hides the stock taskbar. Also installs **reshell** (hotkeys: Win+Ctrl+1/2/3 and Win+\` switch desktops (Win+1..9 open the bar's app buttons), Win+D shows the desktop, Win+I opens Settings, Win+E the file manager; brings the taskbar back if the bar dies), **rs-du**, and a block in your PowerShell profile (`zoxide`, `grep`=rg, `ll`=eza, `cat`=bat; does nothing if they are missing). When **rust-settings** is installed too, **Bar settings** opens the **Topbar** page inside WinRust Settings (8-card layout, live previews, native Bar menu editor, and clock/sound-icon visibility toggles). Without **rust-settings**, the gear (or **Bar settings** in the bar's right-click menu) opens the standalone settings window with sections on the left: Theme and colors (the style, any colour of the bar and the WinRust windows, the bar's opacity), Saved looks (save your own looks and switch between them), Position and size (bottom / top / left / right edge, auto-hide, bar, icon and text size), Buttons on the bar (centered or at the left end like Windows 10, Start in the far left corner, which buttons show), Windows and notifications (snapping, tiling, a bar on every monitor, Alt+Tab), Language and Reset; changes apply at once, the keyboard works too (arrows, Enter, Tab, Esc). App buttons are reordered by dragging. Also: Start groups apps by their Start menu folder (pinned apps stay on top, the rest stay listed); with the wide search field on, you type right in it and the results open over it; built-in CPU and memory widgets; each extra monitor's bar can show its own tray icons; a middle click while dragging a window sends it to the next monitor. Also installs [View Bar Spotify](plugins/view-bar-spotify/README.md), a now-playing widget on the bar (`viewbar` opens it, `viewbar off` closes it).
+**ผลต่อ Windows** เมื่อเลือกแทนที่ระบบค้นหา ตัวติดตั้งจะปิดบริการ Windows Search บล็อก SearchHost.exe และซ่อนช่องค้นหาบนแถบงาน
 
 </details>
 
 <details>
-<summary><b>rust-explorer</b> · A file manager with tabs, and the desktop</summary>
+<summary><b>rtaskmgr-win32</b> · ตัวจัดการงาน เปิดด้วย Ctrl+Shift+Esc</summary>
 <br>
 
-Recycle Bin, WSL and OneDrive in the left pane; Open in Terminal / VS Code; optionally all folders in one window; files copy to and from phones. F11 full screen, Ctrl+Y redo, deleting to the Recycle Bin in the background, `\\server` share lists, pinning network folders, saving and restoring desktop icon layouts, right-button drag menus (with confirmation for the Recycle Bin and executables), and BitLocker unlock prompts for locked drives.
+**ผลต่อ Windows** เมื่อเรียก `taskmgr.exe` ระบบจะเปิดตัวจัดการงาน WinRust โดยไม่แก้ไฟล์ระบบ ติดตั้งตัวล้างดิสก์ **rs-du** เพิ่มด้วย งานตรวจอัปเดตรายชั่วโมงจะล้างรายการที่กักกันครบ 30 วัน หากใช้ `--restore` หรือ `--purge` โดยไม่ระบุอักษรไดรฟ์ คำสั่งจะมีผลกับทุกไดรฟ์ ในการตั้งค่า คุณเลือกปิดคำถามยืนยันก่อนจบหลายกระบวนการหรือจบทั้งกลุ่มได้
 
-**What it changes in Windows:** Folders and drives open in it; **Explorer stops being the shell** (comes back by itself if topbar fails). On fresh installs, adjusts the startup settings of InventorySvc and DoSvc, and the svchost grouping threshold, when their values can be backed up. Its own copier (several files at once on SSDs, unbuffered for big files, progress in the status line) and right-click **Compress to ZIP** (all cores) / **Extract here** (ZIP and 7z), our own ZIP engine; a `.zip` opens like a folder (browse, copy out, open files from it). "Show in folder" from other programs selects the file (for the common folders: Downloads, Documents, Desktop, Pictures, Music, Videos and pinned ones, also when no window is open); the mouse back / forward buttons work; right click the desktop to hide or scale its icons and text, or for Display settings and Personalize; the desktop and folder menus also open cmd or PowerShell as administrator in that folder; phones and cameras show up under Portable devices (browse, open files). Requires topbar
+หน้า **ความเร็ว** มีตัวเลือกที่เปิดและย้อนกลับได้ตามต้องการ
+
+- **โปรไฟล์เกมและงาน** หยุดบริการเบื้องหลัง ปิดตัวเรียกโปรแกรมหรือแอปซิงก์ แล้วเปิดกลับได้ ระหว่างเล่นเกม โปรแกรมเบื้องหลังที่ใช้ซีพียูหนักจะเข้าโหมดประสิทธิภาพ
+- **หน่วยความจำ** ล้างแคชสแตนด์บายทันทีหรืออัตโนมัติขณะแถบงานทำงานได้ โปรแกรมที่ย่อหน้าต่างไว้จะเข้าโหมดประสิทธิภาพและมีลำดับความสำคัญในการใช้หน่วยความจำลดลง เมื่อคืนหน้าต่างจะกลับมาทำงานเต็มกำลัง
+- **งานเบื้องหลัง** เลือกบล็อกกระบวนการของเมนูเริ่ม Windows วิดเจ็ต และ Phone Link รวมการอัปเดตไว้ที่ `winget upgrade` สัปดาห์ละครั้ง หรือจำกัดการทำงานเบื้องหลังของแอป Store ปิดการแชร์การอัปเดตระหว่างเครื่อง ยกเลิกเวลาหน่วงเริ่มแอป และลดลำดับความสำคัญของการสแกนตามกำหนดเวลาของ Defender
+- **ดิสก์และเครือข่าย** เลือกให้ NTFS งดบันทึกเวลาเข้าถึงล่าสุดและงดสร้างชื่อย่อแบบ 8.3 หรือบล็อกโฆษณาผ่านไฟล์ hosts
+- **ความปลอดภัย** มีตัวเลือกยกเว้นแคชบิลด์และคลังเกมจากการสแกนของ Defender และปิดการรักษาความปลอดภัยแบบใช้การจำลองเสมือนกับความสมบูรณ์ของหน่วยความจำ ตัวเลือกหลังอาจช่วยให้เกมเร็วขึ้น แต่ลดการป้องกันเคอร์เนลและต้องยืนยันก่อน
+
+หน้า **เริ่มต้นระบบ** แสดงงานตอนเข้าสู่ระบบและตอนบูต รวมถึงบริการภายนอกที่เริ่มอัตโนมัติ พร้อมเวลาที่แต่ละรายการทำให้การบูตครั้งก่อน ๆ ช้าลงตามบันทึกของ Windows หน้า **สาเหตุที่ช้า** แสดงเวลาที่ไดรเวอร์ใช้กับ DPC และการขัดจังหวะ หน้าต่างที่ค้าง ดิสก์ที่ตอบสนองช้า และเวลาบูต เมื่อถอนโปรแกรม ระบบจะคืนค่าการปรับแต่งเหล่านี้
 
 </details>
 
 <details>
-<summary><b>rust-explorer-app</b> · Only the rust-explorer file manager, next to the regular Windows taskbar ("WinRust Explorer" in Start); topbar is not needed</summary>
+<summary><b>topbar</b> · แถบงานสไตล์ Windows 11 พร้อมปุ่มหน้าต่าง นาฬิกา ระดับเสียง และเมนู</summary>
 <br>
 
-**What it changes in Windows:** Nothing, apart from the file and a shortcut
+แสดงการแจ้งเตือนแบบป๊อปอัปได้แม้ไม่มี Explorer คลิกเพื่ออ่านข้อความเต็ม เลือกซ่อนปุ่มค้นหา มุมมองงาน หรือเฟืองได้ มีช่องค้นหาแบบกว้าง การปรับขนาดอักษร และปุ่มแป้นพิมพ์สัมผัส จัดแอปไว้กลางแถบ แสดงเฉพาะหน้าต่างบนจอของแต่ละแถบ และคลิกดูตัวอย่างเมื่อแอปมีหลายหน้าต่างได้ นอกจากนี้ยังตั้งให้ PrtSc จับภาพเฉพาะพื้นที่ ปิดการเลือกหน้าต่างด้วยการชี้ใน Alt+Tab และซ่อนแบนเนอร์ร้านค้าได้ รายการเครือข่ายมีปุ่ม VPN
+
+ตั้งแต่ v0.8.7 เป็นต้นมา มีภาพตัวอย่างขณะลากหน้าต่างไปจัดชิดขอบ ใช้ Win+ปุ่มลูกศรได้โดยไม่มี Explorer เปิดเดสก์ท็อปเสมือนจากมุมมองงานได้ มีรายการทางลัดประจำแอป และลากไฟล์ไปวางบนปุ่มแอปเพื่อเปิดไฟล์ได้ การตั้งค่าด่วนมีปุ่ม VPN กับตัวปรับระดับเสียงแยกตามแอป คลิกวันที่บน Dynamic Island เพื่อดูปฏิทิน ตั้งให้ถามก่อนล็อก พัก หรือปิดเครื่องได้ รวมถึงเลือกแสดงถังรีไซเคิล วิดเจ็ต GPU และปรับขนาดกับระยะห่างไอคอนถาดระบบ
+
+**จับภาพและบันทึกหน้าจอ** กด Win+Shift+S เพื่อเลือกพื้นที่ หน้าต่าง หรือทั้งจอ แล้วเลือกภาพนิ่งหรือวิดีโอ กด Win+Shift+R เพื่อเริ่มหรือหยุดบันทึกวิดีโอ MP4 พร้อมเสียงคอมพิวเตอร์ และเสียงไมโครโฟนหากเปิดไว้ ไฟล์จะอยู่ใน `Videos\Screen Recordings`
+
+**ผลต่อ Windows** ซ่อนแถบงานเดิมและติดตั้ง **reshell** เพื่อจัดการแป้นลัดและเรียกแถบงานเดิมกลับหากแถบ WinRust หยุดทำงาน นอกจากนี้ยังติดตั้ง **rs-du** และเพิ่มส่วนตั้งค่าในโพรไฟล์ PowerShell สำหรับ `zoxide` และคำสั่งย่อ `grep` แทน rg, `ll` แทน eza และ `cat` แทน bat หากไม่มีโปรแกรมนั้นก็จะไม่ตั้งคำสั่งย่อให้
+
+- **Win+Ctrl+1/2/3** และ <kbd>Win + &#96;</kbd> สลับเดสก์ท็อป ส่วน **Win+1 ถึง Win+9** เปิดแอปตามตำแหน่งบนแถบงาน
+- **Win+D** แสดงเดสก์ท็อป **Win+I** เปิดการตั้งค่า และ **Win+E** เปิดตัวจัดการไฟล์
+
+ถ้าติดตั้ง **rust-settings** เมนู **การตั้งค่าแถบงาน** จะเปิดหน้า **แถบงาน** ในการตั้งค่า WinRust มีการ์ด 8 ใบ ภาพตัวอย่างแบบทันที ตัวแก้ไขเมนู และสวิตช์แสดงนาฬิกากับไอคอนเสียง
+
+หากไม่มี **rust-settings** ให้คลิกเฟืองหรือคลิกขวาที่แถบงานแล้วเลือก **การตั้งค่าแถบงาน** เพื่อเปิดหน้าต่างแยก เลือกธีม สี และความทึบ บันทึกหรือสลับรูปแบบ กำหนดขอบจอที่วางแถบ การซ่อนอัตโนมัติ และขนาดแถบ ไอคอน กับข้อความได้ นอกจากนี้ยังกำหนดตำแหน่งปุ่มว่าจะอยู่กลางหรือชิดซ้ายแบบ Windows 10 วางปุ่มเริ่มที่มุมซ้ายสุด เลือกปุ่มที่แสดง ปรับการจัดหน้าต่าง การแจ้งเตือน การใช้หลายจอ Alt+Tab ภาษา และคืนค่าเริ่มต้นได้ การเปลี่ยนแปลงมีผลทันที ใช้ปุ่มลูกศร Enter, Tab และ Esc ได้
+
+ลากปุ่มแอปเพื่อเรียงใหม่ เมนูเริ่มจัดกลุ่มตามโฟลเดอร์และเก็บแอปที่ปักหมุดไว้ด้านบน หากเปิดช่องค้นหาแบบกว้าง พิมพ์ได้ในช่องและดูผลเหนือช่องทันที มีวิดเจ็ตซีพียูกับหน่วยความจำในตัว แต่ละจอแสดงถาดระบบของตัวเองได้ ขณะลากหน้าต่างให้คลิกปุ่มกลางของเมาส์เพื่อส่งไปจอถัดไป โปรแกรมยังติดตั้ง [วิดเจ็ตเพลงที่กำลังเล่นจาก Spotify](plugins/view-bar-spotify/README.md) เปิดด้วย `viewbar` และปิดด้วย `viewbar off`
 
 </details>
 
 <details>
-<summary><b>wiztree</b> · A disk-usage map ("WinRust Disk" in Start)</summary>
+<summary><b>rust-explorer</b> · ตัวจัดการไฟล์แบบแท็บและเดสก์ท็อป</summary>
 <br>
 
-**What it changes in Windows:** Nothing, apart from the file and a shortcut
+แถบซ้ายมีถังรีไซเคิล WSL และ OneDrive เปิดโฟลเดอร์ใน Terminal หรือ VS Code ได้ เลือกรวมทุกโฟลเดอร์ในหน้าต่างเดียวและคัดลอกไฟล์ระหว่างโทรศัพท์กับเครื่องได้ กด F11 เพื่อแสดงเต็มจอ หรือ Ctrl+Y เพื่อทำซ้ำ
+
+รองรับการย้ายลงถังรีไซเคิลเบื้องหลัง แสดงรายการแชร์จาก `\\server` ปักหมุดโฟลเดอร์เครือข่าย บันทึกและคืนตำแหน่งไอคอนเดสก์ท็อป ลากด้วยปุ่มขวาเพื่อเปิดเมนูพร้อมการยืนยันสำหรับถังรีไซเคิลและไฟล์โปรแกรม และแสดงหน้าต่างปลดล็อกไดรฟ์ BitLocker
+
+**เฉพาะรุ่นไทย** เปิดไลบรารีทีมที่ซิงก์ผ่าน OneDrive จากหัวข้อ SharePoint และดูโควตาบัญชี Google Drive เมื่อโปรแกรมจับคู่ไดรฟ์กับบัญชีได้ [อ่านเงื่อนไขการแสดงพื้นที่](README.th.md#cloud)
+
+**ผลต่อ Windows** ต้องติดตั้ง **topbar** ก่อน ระบบจะเปิดโฟลเดอร์และไดรฟ์ในโปรแกรมนี้ และ **Explorer จะหยุดทำหน้าที่เป็นเชลล์** หาก topbar ขัดข้อง Explorer จะกลับมาทำงานเอง ในการติดตั้งใหม่ หากสำรองค่าเดิมได้ โปรแกรมจะปรับการเริ่มบริการ InventorySvc และ DoSvc รวมถึงเกณฑ์การรวมกลุ่ม svchost
+
+เครื่องมือคัดลอกทำงานพร้อมกันได้หลายไฟล์บน SSD ส่งไฟล์ใหญ่โดยไม่พักข้อมูลในบัฟเฟอร์ และแสดงความคืบหน้าที่แถบสถานะ คลิกขวาเพื่อ **บีบอัดเป็น ZIP** โดยใช้ทุกคอร์ หรือ **แตกไฟล์ที่นี่** สำหรับ ZIP และ 7z ระบบ ZIP ของ WinRust เปิดไฟล์ `.zip` เหมือนโฟลเดอร์ ให้เรียกดู คัดลอก และเปิดไฟล์ภายในได้
+
+คำสั่ง **แสดงในโฟลเดอร์** จากโปรแกรมอื่นจะเลือกไฟล์ให้แม้ยังไม่มีหน้าต่างเปิดอยู่ รองรับดาวน์โหลด เอกสาร เดสก์ท็อป รูปภาพ เพลง วิดีโอ และโฟลเดอร์ที่ปักหมุดไว้ ใช้ปุ่มเมาส์ย้อนกลับและไปข้างหน้าได้ คลิกขวาบนเดสก์ท็อปเพื่อซ่อนหรือปรับขนาดไอคอนกับข้อความ เปิดการตั้งค่าจอภาพ หรือปรับแต่งหน้าตา เมนูเดสก์ท็อปและโฟลเดอร์เปิด cmd หรือ PowerShell ในตำแหน่งนั้นด้วยสิทธิ์ผู้ดูแลระบบได้ โทรศัพท์และกล้องจะอยู่ในหัวข้ออุปกรณ์พกพาสำหรับเรียกดูและเปิดไฟล์
 
 </details>
 
 <details>
-<summary><b>photoview</b> · A fast photo viewer</summary>
+<summary><b>rust-explorer-app</b> · ใช้เฉพาะตัวจัดการไฟล์กับแถบงาน Windows เดิม เปิดจาก WinRust Explorer ในเมนูเริ่มได้โดยไม่ต้องใช้ topbar</summary>
 <br>
 
-**What it changes in Windows:** Adds it to "Open with" (it does not become the default)
+**ผลต่อ Windows** เพิ่มเฉพาะไฟล์โปรแกรมและทางลัด
 
 </details>
 
 <details>
-<summary><b>wintools</b> · Own Notepad, Calculator, Registry Editor, Event Viewer, Device Manager, Disk Management, media player and notification popups</summary>
+<summary><b>wiztree</b> · แผนภาพการใช้พื้นที่ดิสก์ เปิดจาก WinRust Disk ในเมนูเริ่ม</summary>
 <br>
 
-Disk Management formats, resizes, creates and deletes only non-system volumes; notifications show only its own
-
-**What it changes in Windows:** Follow the chosen WinRust style. Replaces Notepad, Calculator, regedit, Event Viewer, Device Manager, Disk Management and Windows Media Player through IFEO; uninstall brings them back
+**ผลต่อ Windows** เพิ่มเฉพาะไฟล์โปรแกรมและทางลัด
 
 </details>
 
 <details>
-<summary><b>rust-settings</b> · Settings in Rust</summary>
+<summary><b>photoview</b> · ตัวดูภาพที่เปิดได้รวดเร็ว</summary>
 <br>
 
-Settings in Rust: display (resolution, refresh rate), sound (volume), power plan and drive space, per-app volume and device choice, night light, **Topbar** settings (when `topbar` is installed), display arrangement by dragging, network adapters, Wi-Fi on every adapter (password or 802.1X), VPN and proxy, mobile hotspot (name, password), Bluetooth, apps, Windows Update, disk cleanup, theme, shortcuts overview, about. The **Right-click menu** page turns off what programs add to that menu (reversible, takes effect after the file manager restarts). Bluetooth file transfer, data received and sent per adapter, and programs with size and install date. The **Security** page shows the antivirus and firewall state, runs a quick, full or folder scan, updates virus definitions, lists recent detections and the state of SmartScreen, memory integrity, Secure Boot and the TPM; turning protection off opens Windows' own window. **Live wallpapers:** the Personalization page lists your Wallpaper Engine video subscriptions and plays one behind the desktop icons (per display, with volume, speed, fill or fit, pause in games and fullscreen); scenes and web wallpapers are not played. Your own videos too (**Add a video…**).
-
-**Terminal in the WinRust look:** a switch on Personalization gives cmd and PowerShell in Windows Terminal the colors of your style and makes cmd open with the logo and a system summary (through its AutoRun value; turning the switch off removes it).
-
-**What it changes in Windows:** Nothing, apart from the file and a shortcut. Win+I and the bar menus open this window instead of Windows Settings (only a few rare pages still open the system ones)
+**ผลต่อ Windows** เพิ่มโปรแกรมลงในเมนู **เปิดด้วย** โดยยังคงแอปเริ่มต้นเดิมไว้
 
 </details>
 
 <details>
-<summary><b>rust-shortcuts</b> · Shortcut settings (<code>WinRust Shortcuts</code> in the Start menu)</summary>
+<summary><b>wintools</b> · แผ่นจดบันทึก เครื่องคิดเลข ตัวแก้ไขรีจิสทรี ตัวแสดงเหตุการณ์ ตัวจัดการอุปกรณ์ การจัดการดิสก์ เครื่องเล่นสื่อ และการแจ้งเตือนแบบป๊อปอัป</summary>
 <br>
 
-Shortcut settings (`WinRust Shortcuts` in the Start menu): view and customize global and in-window shortcuts for the 6 WinRust tools in the registry (`rust-search`, `topbar`, `rust-explorer`, `rtaskmgr-win32`, `photoview`, `wiztree`), with key recording, conflict checks, live reload, and reset to defaults. Intentionally excluded from `%APPDATA%\WinRust\shortcuts.txt`: standard Windows/dialog/OS shell keys (`Ctrl+C`/`X`/`V`/`A`, `Esc`, `Shift+Delete`, `Alt+Tab`, `Win+1..9`, etc.), `wintools`, `rust-settings`, and `rust-search` mod hotkeys.
+เครื่องมือจัดการดิสก์ฟอร์แมต ปรับขนาด สร้าง และลบได้เฉพาะโวลุ่มที่ไม่ใช่โวลุ่มระบบ ส่วนการแจ้งเตือนจะแสดงเฉพาะข้อความของตัวเอง
 
-**What it changes in Windows:** Nothing, apart from the file, a shortcut, and `%APPDATA%\WinRust\shortcuts.txt`.
+**ผลต่อ Windows** เครื่องมือเหล่านี้ใช้สไตล์ WinRust ที่เลือกไว้ ระบบจะเปิดเครื่องมือ WinRust แทน Notepad, Calculator, regedit, Event Viewer, Device Manager, Disk Management และ Windows Media Player ผ่านกลไก IFEO เมื่อถอนการติดตั้ง ระบบจะคืนโปรแกรมเดิม
 
 </details>
 
 <details>
-<summary><b>debloat</b> · Off: telemetry (its scheduled tasks too), diagnostics, Copilot, Recall, Start ads, Edge in the background</summary>
+<summary><b>rust-settings</b> · ศูนย์การตั้งค่าที่เขียนด้วย Rust</summary>
 <br>
 
-**What it changes in Windows:** Services, scheduled tasks and registry policies; old values are saved and restored on uninstall. **Command line only:** `install debloat --yes`
+- **จอภาพและเสียง** ปรับความละเอียด อัตรารีเฟรช ระดับเสียง และแสงกลางคืน ลากเพื่อจัดตำแหน่งจอ และกำหนดระดับเสียงกับอุปกรณ์เสียงแยกตามแอป
+- **ระบบและอุปกรณ์** ดูแผนการใช้พลังงาน พื้นที่ไดรฟ์ และรายการแอปพร้อมขนาดและวันที่ติดตั้ง ล้างดิสก์ จัดการ Windows Update ธีม แป้นลัด และข้อมูลเครื่อง หากติดตั้ง `topbar` จะมีหน้าตั้งค่าแถบงานด้วย
+- **เครือข่าย** ดูปริมาณข้อมูลรับส่งของอะแดปเตอร์แต่ละตัว ตั้งค่า Wi-Fi ด้วยรหัสผ่านหรือ 802.1X จัดการ VPN พร็อกซี ชื่อกับรหัสผ่านฮอตสปอต และส่งไฟล์ผ่าน Bluetooth
+- **เมนูคลิกขวา** ปิดรายการที่โปรแกรมอื่นเพิ่มเข้ามาได้ เปิดกลับได้ภายหลัง การเปลี่ยนแปลงมีผลเมื่อเริ่มตัวจัดการไฟล์ใหม่
+- **ความปลอดภัย** ดูสถานะโปรแกรมป้องกันไวรัส ไฟร์วอลล์ SmartScreen ความสมบูรณ์ของหน่วยความจำ Secure Boot และ TPM สแกนด่วน สแกนทั้งหมด หรือสแกนเฉพาะโฟลเดอร์ อัปเดตฐานข้อมูลไวรัส และดูรายการตรวจพบล่าสุด การปิดระบบป้องกันจะเปิดหน้าต่างของ Windows เอง
+- **ภาพพื้นหลังเคลื่อนไหว** หน้าการตั้งค่าส่วนบุคคลแสดงวิดีโอที่ติดตามใน Wallpaper Engine และเล่นหลังไอคอนเดสก์ท็อปได้แยกตามจอ ปรับเสียง ความเร็ว การแสดงเต็มพื้นที่หรือพอดีจอ และหยุดระหว่างเล่นเกมหรือใช้แอปเต็มจอได้ รองรับวิดีโอส่วนตัวผ่าน **เพิ่มวิดีโอ…** ยังไม่รองรับพื้นหลังประเภทฉากและเว็บ
+
+**เทอร์มินัลในสไตล์ WinRust** เปิดสวิตช์ในหน้าการตั้งค่าส่วนบุคคลเพื่อให้ cmd และ PowerShell ใน Windows Terminal ใช้สีตามสไตล์ที่เลือก เมื่อเปิด cmd จะแสดงโลโก้และข้อมูลสรุประบบผ่านค่า AutoRun เมื่อปิดสวิตช์ โปรแกรมจะนำการตั้งค่านี้ออก
+
+**ผลต่อ Windows** เพิ่มไฟล์กับทางลัด เมื่อกด Win+I หรือเปิดการตั้งค่าจากเมนูแถบงาน ระบบจะเปิดหน้าต่างนี้แทนการตั้งค่า Windows ยกเว้นบางหน้าที่ยังใช้ของระบบ
 
 </details>
 
 <details>
-<summary><b>purge</b> · Removes the bundled junk like Tiny11 does · <b>IRREVERSIBLE, no undo</b></summary>
+<summary><b>rust-shortcuts</b> · ตั้งค่าแป้นลัด เปิดจาก <code>WinRust Shortcuts</code> ในเมนูเริ่ม</summary>
 <br>
 
-Removes the bundled junk like Tiny11 does: Clipchamp, News, Weather, Xbox overlays, Cortana, Widgets, Skype and more, plus telemetry tasks
+ดูและปรับแป้นลัดทั้งระบบและเฉพาะหน้าต่างของเครื่องมือ 6 ตัว ได้แก่ `rust-search`, `topbar`, `rust-explorer`, `rtaskmgr-win32`, `photoview` และ `wiztree` กดชุดปุ่มเพื่อบันทึก ตรวจแป้นลัดซ้ำ โหลดค่าใหม่ทันที หรือคืนค่าเริ่มต้นได้
 
-**What it changes in Windows:** **IRREVERSIBLE, no undo.** Apps are removed for all users and from the image; the Store, Settings, Start and runtimes stay. Run `purge.exe` first: it only lists. **Command line only:** `install purge --yes` (OneDrive, Edge and apps in everyday use such as Outlook and Teams: `purge.exe --apply --onedrive --edge --all`)
+ไฟล์ `%APPDATA%\WinRust\shortcuts.txt` ไม่รวมปุ่มมาตรฐานของ Windows กล่องโต้ตอบ และเชลล์ เช่น `Ctrl+C`, `Ctrl+X`, `Ctrl+V`, `Ctrl+A`, `Esc`, `Shift+Delete`, `Alt+Tab` และ `Win+1..9` รวมถึงแป้นลัดของ `wintools`, `rust-settings` และม็อดของ `rust-search`
+
+**ผลต่อ Windows** เพิ่มไฟล์โปรแกรม ทางลัด และ `%APPDATA%\WinRust\shortcuts.txt`
 
 </details>
 
-On the WinRust desktop, right-click empty space and enable **Use WinRust theme for icon menus** to match the top level of icon context menus to the active look. This is off by default and takes effect the next time you open a menu. Shell commands and extension submenus keep their native behavior; extensions that draw their own items still draw them.
+<details>
+<summary><b>debloat</b> · ปิดการส่งข้อมูลการใช้งาน งานตามกำหนดที่เกี่ยวข้อง การวินิจฉัย Copilot, Recall โฆษณาในเมนูเริ่ม และการทำงานเบื้องหลังของ Edge</summary>
+<br>
 
-Every change except `purge` is reversible: uninstall puts back the values that were there before.
+**ผลต่อ Windows** เปลี่ยนบริการ งานตามกำหนดเวลา และนโยบายรีจิสทรี โปรแกรมสำรองค่าเดิมเพื่อคืนเมื่อถอนการติดตั้ง **ใช้งานผ่านบรรทัดคำสั่งเท่านั้น** ด้วย `install debloat --yes`
 
-## Styles
+</details>
 
-The gear at the left end of the bar opens **Bar settings**; a style picked on its **Theme** page applies at once to the bar, the file manager (rust-explorer) and the search window (Alt+Space):
+<details>
+<summary><b>purge</b> · ลบแอปที่มากับระบบแบบ Tiny11 <b>ลบถาวรและย้อนกลับไม่ได้</b></summary>
+<br>
+
+ลบแอปที่ติดมากับระบบ เช่น Clipchamp ข่าว พยากรณ์อากาศ ส่วนซ้อนทับ Xbox, Cortana, Widgets และ Skype รวมถึงงานส่งข้อมูลการใช้งาน
+
+**ผลต่อ Windows** การลบมีผลกับทุกบัญชีและอิมเมจของระบบ ผู้ใช้ใหม่จะไม่ได้รับแอปที่ถูกลบ ส่วน Store การตั้งค่า เมนูเริ่ม และรันไทม์ยังอยู่ **ถอนปลั๊กอินแล้วแอปเหล่านี้จะไม่กลับมา**
+
+เรียก `purge.exe` โดยไม่ใส่อาร์กิวเมนต์ก่อนเพื่อดูรายการโดยไม่ลบ ใช้งานผ่านบรรทัดคำสั่งเท่านั้น คำสั่ง `install purge --yes` จะลบจริง ส่วน `purge.exe --apply --onedrive --edge --all` จะรวม OneDrive, Edge และแอปที่ใช้ในชีวิตประจำวัน เช่น Outlook และ Teams ด้วย
+
+</details>
+
+บนเดสก์ท็อป WinRust ให้คลิกขวาบริเวณว่างแล้วเปิด **ใช้ธีม WinRust กับเมนูไอคอน** เพื่อให้เมนูคลิกขวาระดับแรกของไอคอนใช้รูปแบบปัจจุบัน ตัวเลือกนี้ปิดไว้ตามค่าเริ่มต้นและมีผลเมื่อเปิดเมนูครั้งถัดไป คำสั่งเชลล์และเมนูย่อยของส่วนขยายยังทำงานตามเดิม ส่วนขยายที่วาดรายการเองยังคงรูปแบบเดิม
+
+เมื่อถอนการติดตั้ง โปรแกรมจะคืนค่าที่สำรองไว้ก่อนเปลี่ยนแปลง ยกเว้นการลบถาวรด้วย `purge`
+
+<a id="styles"></a>
+
+## สไตล์และการปรับแต่ง
+
+คลิกเฟืองด้านซ้ายของแถบงานเพื่อเปิด **การตั้งค่าแถบงาน** เมื่อเลือกสไตล์ในหน้า **ธีม** แถบงาน ตัวจัดการไฟล์ (rust-explorer) และหน้าค้นหา (Alt+Space) จะเปลี่ยนตามทันที
 
 <table>
 <tr>
-<td width="33%" valign="top"><img src="docs/screenshots/styles/normal.webp" alt="Normal"><br><b>Normal</b><br><sub>Windows 11 blue, the bar at the bottom</sub></td>
-<td width="33%" valign="top"><img src="docs/screenshots/styles/terminal.webp" alt="Terminal"><br><b>Terminal</b><br><sub>Green on black, Consolas, square corners</sub></td>
-<td width="33%" valign="top"><img src="docs/screenshots/styles/dock.webp" alt="Floating dock"><br><b>Floating dock</b><br><sub>A pill-shaped bar in the middle; maximized windows get the whole screen, the dock slides away over them and comes back at the bottom edge</sub></td>
+<td width="33%" valign="top"><img src="docs/screenshots/styles/normal.webp" alt="สไตล์ปกติ"><br><b>ปกติ</b><br><sub>สีน้ำเงินแบบ Windows 11 แถบงานอยู่ด้านล่าง</sub></td>
+<td width="33%" valign="top"><img src="docs/screenshots/styles/terminal.webp" alt="สไตล์เทอร์มินัล"><br><b>เทอร์มินัล</b><br><sub>ตัวอักษร Consolas สีเขียวบนพื้นดำและมุมเหลี่ยม</sub></td>
+<td width="33%" valign="top"><img src="docs/screenshots/styles/dock.webp" alt="สไตล์Dock แบบลอย"><br><b>Dock แบบลอย</b><br><sub>แถบทรงแคปซูลอยู่กึ่งกลาง เมื่อขยายหน้าต่างเต็มจอแถบจะเลื่อนหลบและกลับมาเมื่อชี้ขอบล่าง</sub></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><img src="docs/screenshots/styles/tiling.webp" alt="Tiling"><br><b>Tiling</b><br><sub>A thin bar at the top, amber accent, rounded like Normal; "Tile the windows" puts the open windows side by side</sub></td>
-<td width="33%" valign="top"><img src="docs/screenshots/styles/road.webp" alt="White road"><br><b>White road</b><br><sub>Light ivory with gold: faint low-poly triangles, some traced in gold, behind the bar, its panels and rust-settings</sub></td>
-<td width="33%" valign="top"><img src="docs/screenshots/styles/ruby.webp" alt="Ruby"><br><b>Ruby</b><br><sub>Deep garnet with a bright ruby accent: a smooth top-to-bottom gradient with a soft gloss, behind the bar and its panels</sub></td>
+<td width="33%" valign="top"><img src="docs/screenshots/styles/tiling.webp" alt="สไตล์จัดเรียงหน้าต่าง"><br><b>จัดเรียงหน้าต่าง</b><br><sub>แถบบางด้านบน เน้นสีอำพัน มุมโค้งแบบสไตล์ปกติ เลือก “เรียงหน้าต่างที่เปิดอยู่” เพื่อวางหน้าต่างเคียงกัน</sub></td>
+<td width="33%" valign="top"><img src="docs/screenshots/styles/road.webp" alt="สไตล์ถนนสีขาว"><br><b>ถนนสีขาว</b><br><sub>พื้นสีงาช้างแต้มทอง มีลายสามเหลี่ยมจาง ๆ และเส้นขอบสีทองบางส่วนบนแถบงาน แผงเมนู และหน้าตั้งค่า</sub></td>
+<td width="33%" valign="top"><img src="docs/screenshots/styles/ruby.webp" alt="สไตล์ทับทิม"><br><b>ทับทิม</b><br><sub>สีแดงโกเมนเข้มแต้มแดงทับทิมสด ไล่สีจากบนลงล่างพร้อมเงานุ่มบนแถบงานและแผงเมนู</sub></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><img src="docs/screenshots/styles/win98.webp" alt="Windows 98"><br><b>Windows 98</b> (BETA)<br><sub>Classic grey with a navy accent, square corners, Tahoma. 3D bevels on the bar and Explorer</sub></td>
-<td width="33%" valign="top"><img src="docs/screenshots/styles/win7.webp" alt="Windows 7"><br><b>Windows 7</b><br><sub>Aero-like glass blue with white text</sub></td>
-<td width="33%" valign="top"><img src="docs/screenshots/styles/win11-light.webp" alt="Windows 11 Light"><br><b>Windows 11 Light</b><br><sub>The light greys of Windows 11 with a blue accent</sub></td>
+<td width="33%" valign="top"><img src="docs/screenshots/styles/win98.webp" alt="สไตล์Windows 98"><br><b>Windows 98</b> (รุ่นทดลอง)<br><sub>สีเทาคลาสสิกตัดน้ำเงินเข้ม มุมเหลี่ยม แบบอักษร Tahoma และขอบนูนสามมิติบนแถบงานกับตัวจัดการไฟล์</sub></td>
+<td width="33%" valign="top"><img src="docs/screenshots/styles/win7.webp" alt="สไตล์Windows 7"><br><b>Windows 7</b><br><sub>กระจกสีฟ้าแบบ Aero และตัวอักษรสีขาว</sub></td>
+<td width="33%" valign="top"><img src="docs/screenshots/styles/win11-light.webp" alt="สไตล์Windows 11 สว่าง"><br><b>Windows 11 สว่าง</b><br><sub>สีเทาอ่อนของ Windows 11 เน้นสีน้ำเงิน</sub></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><img src="docs/screenshots/styles/win11-dark.webp" alt="Windows 11 Dark"><br><b>Windows 11 Dark</b><br><sub>The dark greys of Windows 11 with a light blue accent</sub></td>
-<td width="33%" valign="top"><img src="docs/screenshots/styles/oxid.webp" alt="Oxid"><br><b>Oxid</b> (BETA; by <a href="https://github.com/bloodyhill">@bloodyhill</a>)<br><sub>Liquid Glass dock and panels rendered on the GPU; the glass can be turned off</sub></td>
-<td width="33%" valign="top"><img src="docs/screenshots/styles/sakura.webp" alt="Sakura"><br><b>Sakura</b><br><sub>Pale pink with a soft gradient from pink to lilac</sub></td>
+<td width="33%" valign="top"><img src="docs/screenshots/styles/win11-dark.webp" alt="สไตล์Windows 11 มืด"><br><b>Windows 11 มืด</b><br><sub>สีเทาเข้มของ Windows 11 เน้นสีฟ้าอ่อน</sub></td>
+<td width="33%" valign="top"><img src="docs/screenshots/styles/oxid.webp" alt="สไตล์Oxid"><br><b>Oxid</b> (รุ่นทดลอง โดย <a href="https://github.com/bloodyhill">@bloodyhill</a>)<br><sub>Dock และแผงแบบกระจก Liquid Glass วาดด้วย GPU ปิดเอฟเฟกต์กระจกได้</sub></td>
+<td width="33%" valign="top"><img src="docs/screenshots/styles/sakura.webp" alt="สไตล์ซากุระ"><br><b>ซากุระ</b><br><sub>ชมพูอ่อนไล่เฉดไปจนถึงม่วงไลแลค</sub></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><img src="docs/screenshots/styles/lagoon.webp" alt="Lagoon"><br><b>Lagoon</b><br><sub>Deep teal with a gradient from green to blue</sub></td>
+<td width="33%" valign="top"><img src="docs/screenshots/styles/lagoon.webp" alt="สไตล์ลากูน"><br><b>ลากูน</b><br><sub>สีเขียวอมฟ้าเข้ม ไล่เฉดเขียวไปน้ำเงิน</sub></td>
 </tr>
 </table>
 
 <details>
-<summary><b>Saved looks, theme files, and preview transparency</b></summary>
+<summary><b>รูปแบบที่บันทึกไว้ ไฟล์ธีม และความโปร่งใสของภาพตัวอย่าง</b></summary>
 
-The settings window also sets the bar position (bottom, top, left or right: a side bar shows icons only and the panels open next to it), icon size, and auto-hide. Win+Alt+T tiles the open windows.
+หน้าตั้งค่ากำหนดตำแหน่งแถบงานที่ขอบล่าง บน ซ้าย หรือขวา รวมถึงขนาดไอคอนและการซ่อนอัตโนมัติ แถบด้านข้างจะแสดงเฉพาะไอคอนและเปิดแผงติดกับแถบ กด Win+Alt+T เพื่อเรียงหน้าต่างที่เปิดอยู่
 
-To change looks with Windows, open **Saved looks → Follow Windows** and choose a saved look for both **Light** and **Dark**. WinRust uses the Windows **app** mode, including when Windows uses different app and system modes. **Use the fixed look** restores your previous manual settings. Picking a theme or applying a look directly also exits automatic switching.
+หากต้องการเปลี่ยนรูปแบบตาม Windows ให้เปิด **รูปแบบที่บันทึกไว้ → ตาม Windows** แล้วเลือกรูปแบบสำหรับทั้งโหมด **สว่าง** และ **มืด** WinRust อิงโหมดสีของ **แอป** แม้ Windows ตั้งสีแอปและสีระบบต่างกัน เลือก **ใช้รูปแบบคงที่** เพื่อกลับไปใช้ค่าที่ตั้งเองก่อนหน้า การเลือกธีมหรือใช้รูปแบบโดยตรงจะปิดการสลับอัตโนมัติเช่นกัน
 
-The optional `%ProgramData%\WinRust\windows-looks.txt` contains `light=<saved look name>` and `dark=<saved look name>`, one per line. An incomplete pair or a deleted look leaves the fixed appearance in use. Switching Windows modes does not write the saved looks or the manual appearance files.
+หากต้องการตั้งค่าผ่านไฟล์ ให้ใส่ `light=<ชื่อรูปแบบที่บันทึกไว้>` และ `dark=<ชื่อรูปแบบที่บันทึกไว้>` คนละบรรทัดใน `%ProgramData%\WinRust\windows-looks.txt` หากระบุไม่ครบหรือรูปแบบถูกลบ โปรแกรมจะใช้รูปแบบคงที่ต่อไป การสลับโหมด Windows จะไม่เขียนทับรูปแบบที่บันทึกไว้หรือไฟล์ที่ตั้งค่าด้วยตนเอง
 
-The choice is stored in `%ProgramData%\WinRust\style.txt`.
+ตัวเลือกสไตล์จะเก็บใน `%ProgramData%\WinRust\style.txt`
 
-For a teal floating dock, append the two lines from [Mist Teal](assets/themes/mist-teal.txt) to `%ProgramData%\WinRust\themes.txt` (a UTF-8 text file). Open **Bar settings → Saved looks** and pick **Mist Teal Light** or **Mist Teal Dark**.
+หากต้องการ Dock ลอยสีเขียวอมฟ้า ให้คัดลอกสองบรรทัดจาก [Mist Teal](assets/themes/mist-teal.txt) ไปต่อท้าย `%ProgramData%\WinRust\themes.txt` ซึ่งเป็นไฟล์ข้อความ UTF-8 แล้วเปิด **การตั้งค่าแถบงาน → รูปแบบที่บันทึกไว้** เลือก **Mist Teal Light** หรือ **Mist Teal Dark**
 
-Turn on **Transparent preview background** in the bar settings (transparency section) to make the edges of Alt+Tab and taskbar window previews translucent. Window cards, titles and live thumbnails stay solid. This option is off by default and independent of **Bar opacity**.
+เปิด **พื้นหลังภาพตัวอย่างแบบโปร่งใส** ในหมวดความโปร่งใสของการตั้งค่าแถบงาน เพื่อให้ขอบภาพตัวอย่างของ Alt+Tab และแถบงานโปร่งแสง การ์ดหน้าต่าง ชื่อ และภาพย่อสดยังคงทึบ ตัวเลือกนี้ปิดไว้ตามค่าเริ่มต้นและแยกจาก **ความทึบของแถบงาน**
 
 </details>
 
-## Benchmark
+<a id="benchmark"></a>
 
-One-off measurements on one machine (Windows 11 IoT Enterprise 10.0.26300, RTX 4060 Laptop, NTFS). Treat them as orders of magnitude, not lab numbers.
+## ผลทดสอบประสิทธิภาพ
 
-<p align="center"><img src="docs/screenshots/benchmark.webp" alt="WinRust benchmark chart: 185× faster file search, 64× faster ZIP packing, 8× less shell memory and 7× faster folder windows than Windows" width="100%"></p>
+ผลจากโครงการต้นฉบับวัดบนเครื่องเดียวที่ใช้ Windows 11 IoT Enterprise 10.0.26300, RTX 4060 Laptop และ NTFS ใช้ดูแนวโน้มเท่านั้น ผลบนเครื่องอื่นและรุ่นภาษาไทยอาจต่างออกไป
 
-| What | Windows | WinRust | Difference |
+<p align="center"><img src="docs/screenshots/benchmark.webp" alt="ผลทดสอบ WinRust เทียบกับ Windows ค้นหาไฟล์เร็วขึ้น 185 เท่า บีบอัด ZIP เร็วขึ้น 64 เท่า เชลล์ใช้หน่วยความจำประมาณหนึ่งในแปด และเปิดหน้าต่างโฟลเดอร์เร็วขึ้น 7 เท่า" width="100%"></p>
+
+| รายการทดสอบ | Windows | WinRust | ส่วนต่าง |
 |---|---:|---:|---:|
-| File search over all of C: (`dir /s` vs rust-search) | 8,340 ms | 45 ms | **185×** |
-| Open a folder window | 420 ms | 60 ms | **7×** |
-| Shell memory (four shell processes vs explorer.exe) | 366 MB | 46 MB | **8×** |
-| Pack 5,000 files into a ZIP | 48.4 s | 0.75 s | **64×** |
+| ค้นหาด้วย `dir /s` เทียบกับ rust-search ที่ค้นหาทั้งไดรฟ์ C: | 8,340 ms | 45 ms | **185 เท่า** |
+| เปิดหน้าต่างโฟลเดอร์ | 420 ms | 60 ms | **7 เท่า** |
+| หน่วยความจำของเชลล์ เปรียบเทียบ explorer.exe กับ 4 กระบวนการของ WinRust | 366 MB | 46 MB | **8 เท่า** |
+| บีบอัด 5,000 ไฟล์เป็น ZIP | 48.4 วินาที | 0.75 วินาที | **64 เท่า** |
 
-In short: **61–99% faster or smaller in the size/speed tests, equal on idle CPU and on copying one big file.**
+**สรุป** ในการทดสอบด้านขนาดและความเร็ว ตัวเลขลดลงประมาณ 61–99% การใช้ซีพียูขณะว่างและเวลาคัดลอกไฟล์ใหญ่ไฟล์เดียวใกล้เคียงกัน
 
 <details>
-<summary><b>All benchmark rows, caveats, and background load</b></summary>
+<summary><b>ผลทดสอบทุกรายการ ข้อจำกัด และการใช้ทรัพยากรเบื้องหลัง</b></summary>
 
-| What | Windows | WinRust | Difference |
+| รายการทดสอบ | Windows | WinRust | ส่วนต่าง |
 |---|---|---|---|
-| File search (rust-search over all of C: vs `dir /s` over one folder) | 8,340 ms | 45 ms | **185×** · 99.5% faster |
-| Same vs `Get-ChildItem -Recurse` | 16,200 – 28,600 ms | 45 ms | **360–636×** · 99.7–99.8% faster |
-| Open a folder window (rust-explorer, median of 5 runs) | 420 ms | 60 ms | **7×** · 86% faster |
-| Shell memory (topbar + rust-explorer + rs-shell + reshell vs explorer.exe) | 366 MB | 46 MB | **8×** · 87% less |
-| Same, plus the search index (53 MB) | 366 MB | 99 MB | **3.7×** · 73% less |
-| File manager binary size (now with ZIP and 7z inside) | 3,280 KB | 1,284 KB | **2.6×** · 61% smaller |
-| Task manager binary size | 5,791 KB | 1,186 KB | **4.9×** · 80% smaller |
-| Idle CPU of the bar (topbar after optimization, % of one core) | 0.00–0.10% (explorer) | 0.05–0.10% | on par with Explorer |
-| Copy 5,000 small files, ~160 MB (rust-explorer: IFileOperation, Explorer's engine, vs its own copier) | 16.3 s | 2.3 s | **7×** · 86% faster |
-| Copy one 1 GB file (same) | 0.58 s | 0.60 s | equal |
-| Pack the same 5,000 files into ZIP (`Compress-Archive` vs rust-explorer's Compress to ZIP) | 48.4 s | 0.75 s | **64×** · 98% faster |
+| ค้นหาไฟล์ด้วย `dir /s` ในโฟลเดอร์เดียว เทียบกับ rust-search ทั้งไดรฟ์ C: | 8,340 ms | 45 ms | **185 เท่า** · เวลาลดลง 99.5% |
+| เทียบกับ `Get-ChildItem -Recurse` | 16,200–28,600 ms | 45 ms | **360–636 เท่า** · เวลาลดลง 99.7–99.8% |
+| เปิดหน้าต่างโฟลเดอร์ใน rust-explorer ค่ามัธยฐานจาก 5 ครั้ง | 420 ms | 60 ms | **7 เท่า** · เวลาลดลง 86% |
+| หน่วยความจำของเชลล์ เปรียบเทียบ explorer.exe กับ topbar + rust-explorer + rs-shell + reshell | 366 MB | 46 MB | **8 เท่า** · ใช้น้อยลง 87% |
+| รวมดัชนีค้นหาอีก 53 MB | 366 MB | 99 MB | **3.7 เท่า** · ใช้น้อยลง 73% |
+| ขนาดไฟล์โปรแกรมจัดการไฟล์ รวมเครื่องมือ ZIP และ 7z | 3,280 KB | 1,284 KB | **2.6 เท่า** · เล็กลง 61% |
+| ขนาดไฟล์โปรแกรมจัดการงาน | 5,791 KB | 1,186 KB | **4.9 เท่า** · เล็กลง 80% |
+| ซีพียูที่แถบงานใช้ขณะว่าง หลังปรับประสิทธิภาพ topbar คิดเป็นเปอร์เซ็นต์ของหนึ่งคอร์ | 0.00–0.10% (Explorer) | 0.05–0.10% | ใกล้เคียงกับ Explorer |
+| คัดลอกไฟล์เล็ก 5,000 ไฟล์ รวมประมาณ 160 MB เทียบกลไก IFileOperation ของ Explorer กับตัวคัดลอกของ rust-explorer | 16.3 วินาที | 2.3 วินาที | **7 เท่า** · เวลาลดลง 86% |
+| คัดลอกไฟล์เดียวขนาด 1 GB ด้วยวิธีเดียวกัน | 0.58 วินาที | 0.60 วินาที | ใกล้เคียงกัน |
+| บีบอัดไฟล์ชุดเดิม 5,000 ไฟล์ด้วย `Compress-Archive` เทียบกับคำสั่งบีบอัดเป็น ZIP ของ rust-explorer | 48.4 วินาที | 0.75 วินาที | **64 เท่า** · เวลาลดลง 98% |
 
-In short: **61–99% faster or smaller in the size/speed tests, equal on idle CPU and on copying one big file.** Caveats: rs searches a ready-made MFT index (it pays 53 MB of memory for that), while `dir` and PowerShell walk the disk from scratch; explorer.exe was still running with its windows during the test, so the memory gain is slightly overstated; Windows Search and the stock Task Manager were not compared. The copy and ZIP runs (`cargo test -p rust-explorer --release bench -- --ignored`) were single runs on data that was just written, so both sides read from the memory cache; our ZIP was slightly bigger (0.9 MB vs 0.7 MB) because each file is compressed on its own core.
+**ข้อจำกัดของการเปรียบเทียบ**
 
-### Background load
+- rs ค้นหาจากดัชนี MFT ที่เตรียมไว้แล้วโดยใช้หน่วยความจำ 53 MB ส่วน `dir` และ PowerShell ต้องไล่อ่านดิสก์ใหม่ การทดสอบนี้ไม่ได้เปรียบเทียบกับ Windows Search หรือตัวจัดการงานเดิมของ Windows
+- ช่วงทดสอบยังมีหน้าต่าง explorer.exe เปิดอยู่ ตัวเลขการประหยัดหน่วยความจำจึงอาจสูงกว่าความเป็นจริงเล็กน้อย
+- การคัดลอกและบีบอัด ZIP ทดสอบครั้งเดียวด้วย `cargo test -p rust-explorer --release bench -- --ignored` บนข้อมูลที่เพิ่งเขียน ทั้งสองฝั่งจึงอ่านจากแคชในหน่วยความจำ ไฟล์ ZIP ของ WinRust ใหญ่กว่าเล็กน้อย (0.9 MB เทียบกับ 0.7 MB) เพราะแยกบีบอัดแต่ละไฟล์บนคนละคอร์
 
-The programs that stay running, before and after the event-driven rework of v0.5.7, on the same machine: CPU time used over 60 s of an idle desktop (the process's `TotalProcessorTime`), private memory and open handles. "Before" is the build that was installed just before the rework.
+<a id="background-load"></a>
 
-| Program | Idle CPU before | Idle CPU after | Private memory before | after | Handles before | after |
+### การใช้ทรัพยากรเบื้องหลัง
+
+ตารางนี้เปรียบเทียบโปรแกรมที่ทำงานค้างไว้บนเครื่องเดิม ก่อนและหลังปรับให้ตอบสนองตามเหตุการณ์ใน v0.5.7 โดยวัดเวลาซีพียูของแต่ละกระบวนการ (`TotalProcessorTime`) ขณะเดสก์ท็อปว่างเป็นเวลา 60 วินาที หน่วยความจำส่วนตัว และจำนวนแฮนเดิลที่เปิดอยู่ คอลัมน์ก่อนปรับใช้รุ่นที่ติดตั้งอยู่ก่อนเปลี่ยนระบบ
+
+| โปรแกรม | ซีพียูขณะว่างก่อนปรับ | หลังปรับ | หน่วยความจำส่วนตัวก่อนปรับ | หลังปรับ | แฮนเดิลก่อนปรับ | หลังปรับ |
 |---|---|---|---|---|---|---|
-| topbar | 6.3 ms/s (0.63% of a core) | 0.5 ms/s (0.05%) | 9.2 MB | 7.7 MB | 459 | 426 |
-| rs-launcher (Alt+Space, hidden) | 6.3 ms/s (0.63%) | 0 | 12.7 MB | 1.4 MB | 800 | 110 |
+| topbar | 6.3 ms/s (0.63% ของหนึ่งคอร์) | 0.5 ms/s (0.05%) | 9.2 MB | 7.7 MB | 459 | 426 |
+| rs-launcher (ซ่อนอยู่ เรียกด้วย Alt+Space) | 6.3 ms/s (0.63%) | 0 | 12.7 MB | 1.4 MB | 800 | 110 |
 | rs-shell | 2.1 ms/s (0.21%) | 0 | 1.2 MB | 1.3 MB | 95 | 102 |
-| rs (search index service) | 0 | 0.26 ms/s | 59.6 MB | 56.7 MB | 70 | 70 |
+| rs (บริการสร้างดัชนีค้นหา) | 0 | 0.26 ms/s | 59.6 MB | 56.7 MB | 70 | 70 |
 
-What changed: the bar follows window events instead of listing every window twice a second, and draws its background once instead of on every frame; rs-launcher no longer refreshes the whole process list every 2 s; rs-shell stopped starting reg.exe and taking process snapshots. The idle-CPU row of the table above was measured another way, before this work.
+**สิ่งที่เปลี่ยนไป** แถบงานติดตามเหตุการณ์ของหน้าต่างแทนการดึงรายชื่อหน้าต่างทั้งหมดวินาทีละสองครั้ง และวาดพื้นหลังครั้งเดียวแทนการวาดทุกเฟรม ส่วน rs-launcher หยุดรีเฟรชรายการกระบวนการทั้งหมดทุก 2 วินาที และ rs-shell เลิกเรียก reg.exe กับเก็บภาพรวมกระบวนการ ตัวเลขซีพียูขณะว่างในตารางผลทดสอบด้านบนวัดด้วยอีกวิธีหนึ่งก่อนการปรับครั้งนี้
 
 </details>
 
-## Community
+<a id="community"></a>
+
+## ชุมชนผู้ใช้
 
 <p align="center">
-  <a href="https://discord.gg/5H4r7kBsxP"><img src="https://img.shields.io/badge/Discord-WinRust%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" height="42"></a>
+  <a href="https://discord.gg/5H4r7kBsxP"><img src="https://img.shields.io/badge/Discord-%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B8%8A%E0%B8%99%20WinRust-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="ชุมชน WinRust บน Discord" height="42"></a>
 </p>
-<p align="center">Questions, help, ideas and your setups: chat with other users and the developer, in English and Russian.</p>
+<p align="center">ถามคำถาม ขอความช่วยเหลือ เสนอแนวคิด และแชร์การจัดหน้าจอกับผู้ใช้และผู้พัฒนาเป็นภาษาอังกฤษหรือรัสเซีย</p>
 
-- **Found a bug or want a feature?** [Open an issue](https://github.com/HuhDept/WinRust/issues/new). Say your Windows version and which plugins are installed; if the installer is involved, attach the end of `%ProgramData%\plugin-launcher\install.log`. English or Russian are both fine.
-- **Pull requests are welcome.** One fix or one feature per PR, built and tested (`cargo test --workspace`). Big PRs that mix many changes are hard to review and get closed.
-- **Translations** live in the code: the `t!` / `tf!` macros in `common/`. A new language means adding it there and to every text.
+- **เจอปัญหาหรืออยากเสนอฟีเจอร์ให้โครงการต้นฉบับ** [เปิดประเด็นบน GitHub](https://github.com/HuhDept/WinRust/issues/new) ระบุรุ่น Windows และปลั๊กอินที่ติดตั้ง หากเกี่ยวกับตัวติดตั้ง ให้แนบบันทึกส่วนท้ายของ `%ProgramData%\plugin-launcher\install.log` หลังตรวจและปิดบังข้อมูลส่วนตัวแล้ว ใช้ภาษาอังกฤษหรือรัสเซียได้
+- **ร่วมส่งโค้ด** แยกคำขอรวมโค้ดแต่ละรายการให้แก้ปัญหาหรือเพิ่มฟีเจอร์เพียงเรื่องเดียว สร้างโปรแกรมและทดสอบด้วย `cargo test --workspace` ก่อนส่ง การรวมหลายเรื่องไว้ด้วยกันทำให้ตรวจสอบยากและอาจถูกปิดคำขอ
+- **ช่วยแปลภาษา** คำแปลอยู่ในซอร์สโค้ดผ่านแมโคร `t!` และ `tf!` ใน `common/` หากเพิ่มภาษาใหม่ต้องเพิ่มการรองรับที่นี่และใส่คำแปลในข้อความแต่ละรายการ
 
-## Star History
+<a id="star-history"></a>
+
+## ประวัติจำนวนดาวบน GitHub
 
 <p align="center">
   <a href="https://star-history.com/#HuhDept/WinRust&amp;Date">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=HuhDept/WinRust&amp;type=Date&amp;theme=dark">
       <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=HuhDept/WinRust&amp;type=Date">
-      <img alt="Star history chart for HuhDept/WinRust" src="https://api.star-history.com/svg?repos=HuhDept/WinRust&amp;type=Date" width="100%">
+      <img alt="กราฟจำนวนดาวของโครงการ HuhDept/WinRust ตามเวลา" src="https://api.star-history.com/svg?repos=HuhDept/WinRust&amp;type=Date" width="100%">
     </picture>
   </a>
 </p>
 
-## Contributors
+<a id="contributors"></a>
 
-<p align="center">Thanks to everyone who helps build WinRust.</p>
+## ผู้ร่วมพัฒนา
+
+<p align="center">ขอบคุณทุกคนที่ร่วมกันพัฒนา WinRust</p>
 <p align="center">
   <a href="https://github.com/HuhDept/WinRust/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=HuhDept/WinRust" alt="WinRust contributors">
+    <img src="https://contrib.rocks/image?repo=HuhDept/WinRust" alt="ผู้ร่วมพัฒนา WinRust">
   </a>
 </p>
 
-## For developers
+<a id="for-developers"></a>
 
-### How the pieces fit
+## สำหรับนักพัฒนา
+
+<a id="how-the-pieces-fit"></a>
+
+### การทำงานร่วมกันของส่วนประกอบ
 
 ```mermaid
 flowchart LR
   installer["WinRust.exe<br/>plugin-launcher"]
 
-  subgraph shell["Shell"]
+  subgraph shell["เชลล์และเดสก์ท็อป"]
     topbar["topbar"]
     reshell["ReShell"]
     explorer["rust-explorer"]
@@ -415,7 +511,7 @@ flowchart LR
     spotify["view-bar-spotify"]
   end
 
-  subgraph tools["Apps and tools"]
+  subgraph tools["แอปและเครื่องมือ"]
     taskmgr["rtaskmgr-win32"]
     rsdu["rs-du"]
     wiztree["wiztree"]
@@ -446,89 +542,109 @@ flowchart LR
   settings --> wallpaper
 ```
 
-Every component is embedded in the one installer and installed in dependency order. Each plugin saves the Windows values it changes, so uninstall can put them back.
+ตัวติดตั้งรวมทุกส่วนประกอบไว้ในไฟล์เดียว และติดตั้งตัวที่ส่วนอื่นต้องใช้ก่อน ปลั๊กอินจะบันทึกค่าของ Windows ก่อนเปลี่ยนแปลงเพื่อให้คืนค่าได้เมื่อถอนการติดตั้ง
 
-### Layout
+<a id="layout"></a>
+
+### โครงสร้างโครงการ
 
 ```
-src/            the installer (plugin-launcher.exe)
-  main.rs         the plugin table PLUGINS: name, texts, install/uninstall pair, icon
-  install/        what each plugin changes and how it is undone (one file per plugin)
-  cli.rs, ui.rs   the command line and the window; both call the same install functions
-common/         winrust-common: language switch (t!/tf!: 14 languages), UI styles and palettes, reg.exe output parser, NTFS MFT reader
-plugins/        sources of every plugin, each its own crate
-ReShell/        reshell (desktop hotkeys, topbar safety net), ships with topbar
-payload.txt     the exes embedded into the installer, and where the build puts them
-payload/        those exes once built (not in git)
-scripts/        build, update, release
+src/            ตัวติดตั้ง (plugin-launcher.exe)
+  main.rs         ตาราง PLUGINS เก็บชื่อ ข้อความ ฟังก์ชันติดตั้งและถอนการติดตั้ง และไอคอน
+  install/        สิ่งที่ปลั๊กอินแต่ละตัวเปลี่ยนและวิธีคืนค่า แยกไฟล์ตามปลั๊กอิน
+  cli.rs, ui.rs   บรรทัดคำสั่งและหน้าต่างโปรแกรม เรียกใช้ฟังก์ชันติดตั้งชุดเดียวกัน
+common/         winrust-common สลับภาษา (t!/tf! รองรับ 15 ภาษา) สไตล์และชุดสี ตัวอ่านผลลัพธ์ reg.exe และตาราง MFT ของ NTFS
+plugins/        ซอร์สโค้ดของแต่ละปลั๊กอิน แยกเป็นคนละแพ็กเกจ Rust
+ReShell/        reshell จัดการแป้นลัดเดสก์ท็อปและคืนแถบงานเมื่อ topbar ขัดข้อง ติดตั้งพร้อม topbar
+payload.txt     รายชื่อไฟล์โปรแกรมที่รวมในตัวติดตั้งและตำแหน่งที่จัดเก็บหลังสร้าง
+payload/        ไฟล์โปรแกรมที่สร้างเสร็จแล้ว ไม่เก็บใน Git
+scripts/        สคริปต์สร้าง อัปเดต และเผยแพร่โปรแกรม
 ```
-Everything is one cargo workspace (one `Cargo.lock`, every exe in `target\release`). `plugins/rust-search` builds separately because it needs `panic = "unwind"` (see `Cargo.toml`).
+โครงการหลักใช้พื้นที่ทำงาน Cargo ร่วมกัน มี `Cargo.lock` ไฟล์เดียว และวางโปรแกรมที่สร้างไว้ใน `target\release` ส่วน `plugins/rust-search` แยกสร้างเพราะต้องใช้ `panic = "unwind"` ดูการตั้งค่าใน `Cargo.toml`
 
-### Adding a language
+<a id="adding-a-language"></a>
 
-`t!("русский", "english", ja: "日本語", pt: "português", zh: "中文", ko: "한국어", uk: "українська")` and `tf!(…)` return each text in the current language. Russian and English are required; the others are optional (`ja:`, `pt:`, `zh:`, `cs:`, `es:`, `de:`, `fr:`, `tr:`, `tw:`, `ko:`, `uk:`, `ar:`) and show the English text when missing. The languages are the `Lang` enum in `common/src/i18n.rs`.
+### การเพิ่มภาษา
 
-### Build
+แมโคร `t!("русский", "english", ja: "日本語", pt: "português", zh: "中文", ko: "한국어", uk: "українська", th: "ไทย")` และ `tf!(…)` คืนข้อความตามภาษาที่เลือก ต้องระบุภาษารัสเซียและอังกฤษเสมอ ส่วนภาษาอื่นใช้คำกำกับ `ja:`, `pt:`, `zh:`, `cs:`, `es:`, `de:`, `fr:`, `tr:`, `tw:`, `ko:`, `uk:`, `ar:` และ `th:` หากไม่มีคำแปลจะใช้ข้อความภาษาอังกฤษ ดูรายการภาษาในชนิดข้อมูล `Lang` ที่ [common/src/i18n.rs](common/src/i18n.rs)
 
-Needs Windows x64, Rust stable (1.95+) with the MSVC toolchain.
+<a id="build"></a>
+
+### การสร้างโปรแกรม
+
+เตรียม Windows x64 และ Rust รุ่นเสถียร 1.95 ขึ้นไปพร้อมชุดเครื่องมือ MSVC ปิดตัวติดตั้งที่กำลังทำงานก่อน แล้วเรียกคำสั่งใน PowerShell จากโฟลเดอร์หลักของโครงการ
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts\build-all.ps1
 ```
-Result: `target\release\plugin-launcher.exe`, with every plugin inside. Close a running installer first. Tests: `cargo test --workspace` (and `cargo test` in `plugins\rust-search`). CI runs the same on every push for both x64 and ARM64 (`.github/workflows/build.yml`).
+ไฟล์ผลลัพธ์คือ `target\release\plugin-launcher.exe` ซึ่งรวมปลั๊กอินทุกตัวไว้แล้ว ทดสอบโครงการหลักด้วย `cargo test --workspace` และเรียก `cargo test` ใน `plugins\rust-search` แยกอีกครั้ง ดูขั้นตอนอัตโนมัติสำหรับ x64 และ ARM64 ใน [.github/workflows/build.yml](.github/workflows/build.yml)
 
-| Script | What it does |
+| สคริปต์ | หน้าที่ |
 |---|---|
-| `build-all.ps1` | everything: plugins → `payload\` → installer |
-| `build-plugins.ps1` | plugins only → `payload\` (no installer rebuild) |
-| `update-plugin.ps1 <plugin>` | rebuild and reinstall one installed plugin without rebuilding the installer (asks for admin via UAC) |
-| `user-mode.ps1`, `dev-update.ps1` | developer mode: run topbar, rust-explorer, rs-shell and reshell from `%LOCALAPPDATA%` on top of Explorer, swap them without admin |
-| `check.ps1` | clippy and tests of all three projects; notes for coding agents are in [AGENTS.md](AGENTS.md) |
-| `bench.ps1` | the search and Task Manager benchmark |
-| `publish.ps1`, `release.ps1` | commit and push; GitHub release with `WinRust.exe` |
+| `build-all.ps1` | สร้างปลั๊กอินทั้งหมด นำไปไว้ใน `payload\` แล้วสร้างตัวติดตั้ง |
+| `build-plugins.ps1` | สร้างเฉพาะปลั๊กอินลงใน `payload\` โดยไม่สร้างตัวติดตั้งใหม่ |
+| `update-plugin.ps1 <plugin>` | สร้างและติดตั้งปลั๊กอินที่มีอยู่ใหม่ทีละตัวโดยไม่ต้องสร้างตัวติดตั้งใหม่ จะขอสิทธิ์ผู้ดูแลระบบผ่าน UAC |
+| `user-mode.ps1`, `dev-update.ps1` | โหมดพัฒนา เรียก topbar, rust-explorer, rs-shell และ reshell จาก `%LOCALAPPDATA%` ร่วมกับ Explorer และสลับไฟล์ได้ด้วยสิทธิ์ผู้ใช้ปกติ |
+| `check.ps1` | เรียก Clippy และทดสอบทั้งสามโครงการ ดูคำแนะนำสำหรับผู้ช่วยเขียนโค้ดใน [AGENTS.md](AGENTS.md) |
+| `bench.ps1` | วัดประสิทธิภาพระบบค้นหาและตัวจัดการงาน |
+| `publish.ps1`, `release.ps1` | บันทึกการเปลี่ยนแปลง ส่งขึ้น Git และเผยแพร่รุ่นพร้อม `WinRust.exe` บน GitHub |
 
-### Command line
+<a id="command-line"></a>
 
-From a terminal **with administrator rights**:
+### การใช้บรรทัดคำสั่ง
+
+เปิดเทอร์มินัล **ด้วยสิทธิ์ผู้ดูแลระบบ** แล้วเลือกใช้เฉพาะคำสั่งที่ต้องการ แทน `<plugin>` ด้วยชื่อปลั๊กอิน ข้อความในวงเล็บเหลี่ยมเป็นตัวเลือก และเครื่องหมาย `|` แยกตัวเลือกแต่ละแบบ
 ```
 plugin-launcher list
-plugin-launcher install <plugin>... --yes (one or more names, or `all` for the default components; without --yes it only prints warnings)
+plugin-launcher install <plugin>... --yes
 plugin-launcher install <plugin>...|all --dry-run --json
-plugin-launcher update <plugin>|all        (reinstall from payload\ in a cargo target\release build)
+plugin-launcher update <plugin>|all
 plugin-launcher uninstall <plugin>
-plugin-launcher rollback --yes           (remove everything)
-plugin-launcher try [minutes]            (the bar for 15 min from a temporary folder, then everything as it was)
-plugin-launcher autoupdate               (one update check now: what the WinRust-update task runs)
+plugin-launcher rollback --yes
+plugin-launcher try [minutes]
+plugin-launcher autoupdate
 ```
 
-Before installing, run `plugin-launcher install rust-explorer topbar --dry-run --json`. It prints one JSON object to stdout with a `components` array. Each entry has a one-based `order`, a `name` and a `warning`. For example, `topbar` is listed before `rust-explorer` even if you name it second. This is the order in which `install` considers the selected components. An actual install skips components that are already installed. The preview leaves settings and files alone, including the installer language. Use both flags without `--yes` or `--lang`.
+- `list` แสดงรายการปลั๊กอิน ส่วน `install` รับชื่อได้หลายตัวหรือใช้ `all` เพื่อเลือกชุดเริ่มต้น หากไม่ระบุ `--yes` โปรแกรมจะแสดงคำเตือนเท่านั้น
+- `update` ติดตั้งซ้ำจาก `payload\` เมื่อใช้รุ่นที่สร้างใน `target\release` ด้วย Cargo ส่วน `uninstall` ถอนตัวที่ระบุ และ `rollback` ถอนทั้งหมด
+- `try` ทดลองแถบงานจากโฟลเดอร์ชั่วคราว ค่าเริ่มต้นคือ 15 นาที จากนั้นจะคืนสภาพเดิม ส่วน `autoupdate` ตรวจอัปเดตทันทีหนึ่งครั้งแบบเดียวกับงาน `WinRust-update`
 
-To include `rust-explorer` in a fresh bulk install, run `plugin-launcher install all rust-explorer --yes`. If `topbar` is already installed, you can install `rust-explorer` on its own.
-Several plugins in one command are installed in the table's order (topbar before rust-explorer); one that fails does not stop the rest. Exit codes: 0 success, 1 error (at least one plugin failed), 2 bad arguments or no `--yes`. With no arguments the window opens. Install log: `%ProgramData%\plugin-launcher\install.log`.
+**ดูตัวอย่างก่อนติดตั้ง** เรียก `plugin-launcher install rust-explorer topbar --dry-run --json` โปรแกรมจะแสดงวัตถุ JSON หนึ่งรายการทางเอาต์พุตมาตรฐาน ภายในมีอาร์เรย์ `components` แต่ละรายการประกอบด้วย `order` ซึ่งเริ่มนับจาก 1, `name` และ `warning` เช่น `topbar` จะแสดงก่อน `rust-explorer` แม้จะระบุชื่อเป็นลำดับที่สอง ลำดับนี้ตรงกับที่ `install` ใช้พิจารณาส่วนประกอบ เมื่อติดตั้งจริงจะข้ามตัวที่มีอยู่แล้ว การดูตัวอย่างจะไม่เปลี่ยนไฟล์ การตั้งค่า หรือภาษาตัวติดตั้ง ใช้ `--dry-run` กับ `--json` คู่กันโดยไม่ใส่ `--yes` หรือ `--lang`
 
-### Native desktop compatibility
+หากติดตั้งหลายส่วนพร้อมกันครั้งแรกและต้องการรวม `rust-explorer` ให้ใช้ `plugin-launcher install all rust-explorer --yes` หากมี `topbar` แล้ว สามารถติดตั้ง `rust-explorer` แยกได้
+การติดตั้งหลายปลั๊กอินในคำสั่งเดียวจะเรียงตามตาราง โดยติดตั้ง topbar ก่อน rust-explorer หากตัวหนึ่งล้มเหลวจะทำตัวอื่นต่อ รหัสจบการทำงาน `0` หมายถึงสำเร็จ `1` หมายถึงมีอย่างน้อยหนึ่งตัวล้มเหลว และ `2` หมายถึงอาร์กิวเมนต์ไม่ถูกต้องหรือไม่ได้ระบุ `--yes` การเรียกโปรแกรมโดยไม่ใส่อาร์กิวเมนต์จะเปิดหน้าต่าง ดูบันทึกได้ที่ `%ProgramData%\plugin-launcher\install.log`
 
-For wallpaper engines and desktop organisers that need Windows Explorer's desktop,
-the overlay supports an opt-in [native desktop mode](docs/native-desktop.md).
-It keeps the WinRust taskbar and tools while Windows owns desktop icons and menus.
+<a id="native-desktop-compatibility"></a>
 
-### Adding a plugin
+### การใช้เดสก์ท็อปเดิมของ Windows
 
-1. A crate in `plugins/<name>`, added to `members` in the root `Cargo.toml`.
-2. A line in `payload.txt`.
-3. `src/install/<name>.rs` with an install/uninstall pair (and a `mod` line in `src/install/mod.rs`). Save the original values before changing anything, so uninstall can put them back.
-4. An entry in `PLUGINS` (`src/main.rs`). The window, its height and the command line pick it up on their own.
+หากใช้โปรแกรมภาพพื้นหลังหรือเครื่องมือจัดระเบียบเดสก์ท็อปที่ต้องพึ่ง Windows Explorer
+ให้เปิด[โหมดเดสก์ท็อปเดิมของ Windows](docs/native-desktop.md) ในส่วนซ้อนทับของ WinRust ได้ตามต้องการ
+Windows จะดูแลไอคอนและเมนูบนเดสก์ท็อป ส่วนแถบงานและเครื่องมือยังใช้ของ WinRust
 
-## WinRust Store
+<a id="adding-a-plugin"></a>
 
-WinRust keeps no project data: each project ships its own `winrust.toml`, media and downloads, and WinRust keeps only an index of approved projects and file hashes. Approvals are pinned to a commit plus a SHA-256 hash (including images). Install happens per user, never as admin. See `docs/store.md` for the full spec and `docs/examples/winrust.toml` for a sample manifest.
+### การเพิ่มปลั๊กอิน
 
-## License
+1. สร้างแพ็กเกจ Rust ใน `plugins/<name>` แล้วเพิ่มลงใน `members` ของ `Cargo.toml` ที่โฟลเดอร์หลัก
+2. เพิ่มรายการหนึ่งบรรทัดใน `payload.txt`
+3. สร้าง `src/install/<name>.rs` พร้อมฟังก์ชันติดตั้งและถอนการติดตั้ง แล้วประกาศ `mod` ใน `src/install/mod.rs` บันทึกค่าเดิมก่อนเปลี่ยนแปลงเพื่อให้คืนค่าได้เมื่อถอนการติดตั้ง
+4. เพิ่มรายการใน `PLUGINS` ที่ `src/main.rs` หน้าต่างจะปรับความสูงและแสดงรายการใหม่โดยอัตโนมัติ บรรทัดคำสั่งจะรู้จักปลั๊กอินใหม่นี้ด้วย
 
-Licensed under either of [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE) at your option.
+<a id="winrust-store"></a>
+
+## ร้านแอป WinRust
+
+แต่ละโครงการดูแลไฟล์ `winrust.toml` สื่อ และไฟล์ดาวน์โหลดของตัวเอง WinRust เก็บเฉพาะดัชนีโครงการที่อนุมัติแล้วกับค่าแฮชของไฟล์ การอนุมัติอ้างอิงคอมมิตและค่า SHA-256 ของไฟล์ รวมถึงรูปภาพ ติดตั้งแยกตามผู้ใช้ด้วยสิทธิ์ปกติ อ่าน[ข้อกำหนดฉบับเต็ม](docs/store.md) และดู[ตัวอย่างไฟล์กำกับ](docs/examples/winrust.toml)
+
+<a id="license"></a>
+
+## สัญญาอนุญาต
+
+เลือกใช้ซอฟต์แวร์ภายใต้สัญญาอนุญาต [MIT](LICENSE-MIT) หรือ [Apache-2.0](LICENSE-APACHE) ได้ตามต้องการ
 
 ---
 
 <p align="center">
   <img src="assets/logo.svg" alt="" width="42"><br>
-  <sub>Made with Rust · <a href="https://discord.gg/5H4r7kBsxP">Discord</a> · <a href="https://github.com/HuhDept/WinRust/issues/new">Report a bug</a> · Star the repo if WinRust helps you</sub>
+  <sub>พัฒนาด้วย Rust · <a href="https://discord.gg/5H4r7kBsxP">Discord</a> · <a href="https://github.com/HuhDept/WinRust/issues/new">แจ้งปัญหา</a> · หาก WinRust มีประโยชน์กับคุณ โปรดกดดาวให้โครงการ</sub>
 </p>
