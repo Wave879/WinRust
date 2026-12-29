@@ -1,6 +1,14 @@
 <p align="center"><img src="assets/logo.svg" alt="WinRust" width="120"></p>
 
-<h1 align="center">WinRust</h1>
+<h1 align="center">WinRust รุ่นภาษาไทย · Thai Edition</h1>
+
+<p align="center"><b>เมนูภาษาไทย · ไลบรารี SharePoint · โควตา Google Drive</b></p>
+
+<p align="center"><a href="README.th.md"><b>อ่านคู่มือภาษาไทย</b></a> · <a href="README.th.md#thai">เปิดภาษาไทย</a> · <a href="README.th.md#tips">ฟีเจอร์น่าลอง</a> · <a href="README.th.md#build">สร้างโปรแกรม</a></p>
+
+> **WinRust รุ่นภาษาไทย** พัฒนาต่อจาก v0.9.0 เปิด **การตั้งค่าส่วนบุคคล → ภาษา → ภาษาที่แสดง** แล้วเลือก **ภาษาไทย** รุ่นนี้แยกไลบรารี SharePoint ที่ซิงก์ผ่าน OneDrive ไว้ในแถบด้านซ้าย และแสดงโควตา Google Drive ในไดรฟ์แบบสตรีมเมื่อจับคู่บัญชีได้
+>
+> This fork adds Thai across WinRust, a collapsible SharePoint section and Google Drive cloud quota display. [Build the Thai edition from source](README.th.md#build). The release badges and download links below belong to [upstream WinRust](https://github.com/HuhDept/WinRust).
 
 <p align="center"><b>Your Windows, minus the bloat.</b><br>The taskbar, File Explorer, file search and Task Manager rebuilt in Rust: native, tiny and fast.</p>
 
@@ -20,7 +28,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/HuhDept/WinRust/releases/latest"><b>Download WinRust.exe</b></a> ·
+  <a href="https://github.com/HuhDept/WinRust/releases/latest"><b>Download upstream WinRust.exe</b></a> ·
   <a href="#install">Install</a> ·
   <a href="#what-gets-installed">What's inside</a> ·
   <a href="#benchmark">Benchmarks</a> ·
@@ -29,7 +37,7 @@
   <a href="CODE_SIGNING.md">Code signing policy</a>
 </p>
 
-<p align="center"><b>English</b> · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a> · <a href="README.ja.md">日本語</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.zh.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.ko.md">한국어</a> · <a href="README.fr.md">Français</a> · <a href="README.tr.md">Türkçe</a></p>
+<p align="center"><b>English</b> · <a href="README.ru.md">Русский</a> · <a href="README.uk.md">Українська</a> · <a href="README.ja.md">日本語</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.zh.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.ko.md">한국어</a> · <a href="README.fr.md">Français</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.th.md">ภาษาไทย</a></p>
 
 <p align="center"><img src="docs/screenshots/taskbar.webp" alt="WinRust desktop in the Normal style: Rust Explorer and Settings over a blue and orange wallpaper, with the bar along the bottom showing app icons, CPU and memory" width="100%"></p>
 
@@ -112,7 +120,7 @@ If UAC asks for **another administrator's** password, the per-user settings (sta
 
 **Manual update:** download the new `WinRust.exe` from the releases page, run it as administrator and press **Update…** on the first page (shown when at least one installed component differs from the installer): components that differ are ticked, untick what should stay as it is and press **Update**. Your settings and the saved original Windows values stay.
 
-The installer is in English. Its corner holds a language drop-down — English, Русский, 日本語, Português (Brasil), 简体中文, Čeština, Español, Deutsch, Français, Türkçe, 繁體中文（台灣）, 한국어, Українська, العربية (a text without a translation shows in English); the same list sits behind the gear on the bar (**Bar settings → Language**), and rust-settings has it on its Personalization page (**Interface language**). The choice is stored in `%ProgramData%\WinRust\lang.txt` (`en`, `ru`, `ja`, `pt`, `zh`, `cs`, `es`, `de`, `fr`, `tr`, `zh-TW`, `ko`, `uk`, `ar`); every running WinRust program switches within a second, no restart needed (a window that builds some texts when it opens, such as menus or column headers, shows those in the new language the next time it opens).
+The installer has a language drop-down in the corner — English, Русский, 日本語, Português (Brasil), 简体中文, Čeština, Español, Deutsch, Français, Türkçe, 繁體中文（台灣）, 한국어, Українська, العربية, ภาษาไทย (a text without a translation shows in English); the same list sits behind the gear on the bar (**Bar settings → Language**), and rust-settings has it on its Personalization page (**Interface language**). The choice is stored in `%ProgramData%\WinRust\lang.txt` (`en`, `ru`, `ja`, `pt`, `zh`, `cs`, `es`, `de`, `fr`, `tr`, `zh-TW`, `ko`, `uk`, `ar`, `th`); every running WinRust program switches within a second, no restart needed (a window that builds some texts when it opens, such as menus or column headers, shows those in the new language the next time it opens).
 
 </details>
 
