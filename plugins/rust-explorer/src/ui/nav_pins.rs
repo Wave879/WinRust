@@ -179,6 +179,8 @@ pub fn nav_refresh_pins() {
         if !tabs.is_null() { unsafe { InvalidateRect(tabs, ptr::null(), 0); } }
         return;
     }
+    // OneDrive can start or stop syncing a library while this window is inactive.
+    sharepoint::refresh();
     if section_folded(Section::Quick) { return; } // the Quick access rows are hidden: nothing in them shows, hides or moves
     // another window hid or showed the OneDrive row: rebuild the pane (only the fixed row counts, not a pin of that folder);
     // so does Windows' switch for recent items

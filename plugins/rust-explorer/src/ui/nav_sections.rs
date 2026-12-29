@@ -1,5 +1,5 @@
 #![allow(unsafe_op_in_unsafe_fn)]
-//! The three sections of the left pane — Quick access, Drives and Network: each heading folds its rows on a click.
+//! The left pane sections: each heading folds its rows on a click.
 //! The folded state lasts while the window is open (no file is written).
 use super::*;
 use super::nav_pins::NAV;
@@ -7,7 +7,7 @@ use std::cell::Cell;
 use std::path::PathBuf;
 
 #[derive(Clone, Copy, PartialEq, Eq)]
-pub enum Section { Quick, Drives, Network }
+pub enum Section { Quick, SharePoint, Drives, Network }
 
 thread_local! { static FOLDED: Cell<u8> = const { Cell::new(0) }; }
 
@@ -25,7 +25,7 @@ pub fn set_section_folded(s: Section, folded: bool) {
 fn drives_label() -> &'static str { t!("Диски", "Drives", ar: "محركات الأقراص", ja: "ドライブ", pt: "Unidades", zh: "磁盘分区", cs: "Disky", es: "Unidades", de: "Laufwerke", fr: "Lecteurs", tr: "Sürücüler", tw: "磁碟分區", ko: "드라이브", uk: "Диски") }
 fn network_label() -> &'static str { t!("Сеть", "Network", ar: "الشبكة", ja: "ネットワーク", pt: "Rede", zh: "网络", cs: "Síť", es: "Red", de: "Netzwerk", fr: "Réseau", tr: "Ağ", tw: "網路", ko: "네트워크", uk: "Мережа") }
 
-fn head(sec: Section, title: &str) -> NavItem {
+pub(super) fn head(sec: Section, title: &str) -> NavItem {
     NavItem { title: title.into(), path: PathBuf::new(), glyph: "", cap: None, sec: Some(sec) }
 }
 
@@ -75,6 +75,7 @@ pub fn nav_init(h: HWND) {
         v.push(NavItem { title: t!("Корзина", "Recycle Bin", ar: "سلة المحذوفات", ja: "ごみ箱", pt: "Lixeira", zh: "回收站", es: "Papelera de reciclaje", de: "Papierkorb", fr: "Corbeille", tr: "Geri Dönüşüm Kutusu", tw: "資源回收筒", ko: "휴지통", uk: "Кошик").into(), path: PathBuf::from(crate::BIN), glyph: "\u{E74D}", cap: None, sec: None });
         v.push(NavItem { title: pc_label().into(), path: THIS_PC.into(), glyph: "\u{E7F4}", cap: None, sec: None });
     }
+    v.extend(sharepoint::rows());
     let drives = drive_inventory();
     v.push(head(Section::Drives, drives_label()));
     if !section_folded(Section::Drives) {
