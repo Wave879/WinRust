@@ -6,6 +6,8 @@
 
 <p align="center"><a href="#thai">เปิดภาษาไทย</a> · <a href="#cloud">SharePoint และ Google Drive</a> · <a href="#tips">ฟีเจอร์น่าลอง</a> · <a href="#build">สร้างโปรแกรม</a> · <a href="README.md">English</a></p>
 
+<p align="center"><a href="https://github.com/Wave879/WinRust/blob/main/SUPPORT-TH.md"><b>❤️ สนับสนุน WinRust รุ่นภาษาไทย</b></a> · <sub>ขณะนี้ยังไม่เปิดรับเงิน</sub></p>
+
 รุ่นนี้พัฒนาต่อจาก [WinRust v0.9.0 ของ HuhDept](https://github.com/HuhDept/WinRust/tree/v0.9.0) ในสาขา [`feature/thai-ui`](https://github.com/Wave879/WinRust/tree/feature/thai-ui) ของ Wave879 เพิ่มภาษาไทยในโปรแกรมต่าง ๆ ของ WinRust พร้อมปรับแถบด้านซ้ายของตัวจัดการไฟล์ให้เข้าถึงไลบรารีของทีมและดูพื้นที่บนคลาวด์ได้สะดวกขึ้น
 
 > [!IMPORTANT]

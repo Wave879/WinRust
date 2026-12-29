@@ -6,6 +6,8 @@
 
 <p align="center"><a href="README.th.md"><b>อ่านคู่มือภาษาไทย</b></a> · <a href="README.th.md#thai">เปิดภาษาไทย</a> · <a href="README.th.md#tips">ฟีเจอร์น่าลอง</a> · <a href="README.th.md#build">สร้างโปรแกรม</a></p>
 
+<p align="center"><a href="https://github.com/Wave879/WinRust/blob/main/SUPPORT-TH.md"><b>❤️ สนับสนุน WinRust รุ่นภาษาไทย</b></a> · <sub>ขณะนี้ยังไม่เปิดรับเงิน</sub></p>
+
 > **WinRust รุ่นภาษาไทย** พัฒนาต่อจาก v0.9.0 เปิด **การตั้งค่าส่วนบุคคล → ภาษา → ภาษาที่แสดง** แล้วเลือก **ภาษาไทย** รุ่นนี้แยกไลบรารี SharePoint ที่ซิงก์ผ่าน OneDrive ไว้ในแถบด้านซ้าย และแสดงโควตา Google Drive ในไดรฟ์แบบสตรีมเมื่อจับคู่บัญชีได้
 >
 > This fork adds Thai across WinRust, a collapsible SharePoint section and Google Drive cloud quota display. [Build the Thai edition from source](README.th.md#build). The release badges and download links below belong to [upstream WinRust](https://github.com/HuhDept/WinRust).
