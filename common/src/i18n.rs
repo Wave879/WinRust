@@ -24,9 +24,16 @@ pub enum Lang {
     /// Arabic: texts without `ar:` show the English one. The UI layout is still left-to-right;
     /// full RTL mirroring is a separate change.
     Ar,
+    Th,
 }
 
 impl Lang {
+    /// Display order shared by Settings, the bar and the installer.
+    pub const ALL: [Self; 15] = [
+        Self::En, Self::Ru, Self::Ja, Self::Pt, Self::Zh, Self::Cs, Self::Es, Self::De,
+        Self::Fr, Self::Tr, Self::ZhTw, Self::Ko, Self::Uk, Self::Ar, Self::Th,
+    ];
+
     /// The name of the language in itself (for the switch button).
     pub fn name(self) -> &'static str {
         match self {
@@ -44,6 +51,7 @@ impl Lang {
             Lang::Ko => "한국어",
             Lang::Uk => "Українська",
             Lang::Ar => "العربية",
+            Lang::Th => "ภาษาไทย",
         }
     }
     /// The language after this one: the switch button goes round them.
@@ -62,11 +70,12 @@ impl Lang {
             Lang::ZhTw => Lang::Ko,
             Lang::Ko => Lang::Uk,
             Lang::Uk => Lang::Ar,
-            Lang::Ar => Lang::En,
+            Lang::Ar => Lang::Th,
+            Lang::Th => Lang::En,
         }
     }
     fn code(self) -> &'static str {
-        ["en", "ru", "ja", "pt", "zh", "cs", "es", "de", "fr", "tr", "zh-TW", "ko", "uk", "ar"][self as usize]
+        ["en", "ru", "ja", "pt", "zh", "cs", "es", "de", "fr", "tr", "zh-TW", "ko", "uk", "ar", "th"][self as usize]
     }
     /// The language of a code or a lang.txt line (`en`, `ru`, `ja`, `pt`, `zh`, `uk`, `ar`; `zh-CN`, `zh_CN`, `ar-SA`, and `ar_SA` work too).
     pub fn parse(s: &str) -> Lang {
@@ -87,6 +96,7 @@ impl Lang {
             Some("ko") => Lang::Ko,
             Some("uk") => Lang::Uk,
             Some("ar") => Lang::Ar,
+            Some("th") => Lang::Th,
             _ => Lang::En,
         }
     }
@@ -125,6 +135,7 @@ pub fn lang() -> Lang {
         11 => Lang::Ko,
         12 => Lang::Uk,
         13 => Lang::Ar,
+        14 => Lang::Th,
         _ => {
             let l = file().and_then(|f| std::fs::read_to_string(f).ok()).map_or_else(system_lang, |s| Lang::parse(&s));
             LANG.store(l as u8, Relaxed);
@@ -156,6 +167,7 @@ fn lang_of_langid(id: u16) -> Lang {
         0x12 => Lang::Ko,
         0x22 => Lang::Uk,
         0x01 => Lang::Ar,
+        0x1e => Lang::Th,
         _ => Lang::En,
     }
 }
@@ -198,6 +210,16 @@ mod tests {
         assert_eq!(Lang::parse(std::str::from_utf8(b"\xef\xbb\xbfzh-TW\r\n").unwrap()), Lang::ZhTw);
         assert_eq!(Lang::parse(" zh_CN\r\n"), Lang::Zh);
         assert_eq!(Lang::parse("zh-Hant"), Lang::ZhTw);
+    }
+
+    #[test]
+    fn language_codes_match_the_picker_and_cycle() {
+        for (i, l) in Lang::ALL.iter().copied().enumerate() {
+            assert_eq!(Lang::parse(l.code()), l);
+            assert_eq!(l.next(), Lang::ALL[(i + 1) % Lang::ALL.len()]);
+        }
+        assert_eq!(Lang::Th.name(), "ภาษาไทย");
+        assert_eq!(lang_of_langid(0x041e), Lang::Th);
     }
 
     #[test]
