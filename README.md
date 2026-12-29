@@ -4,6 +4,8 @@
 
 <p align="center"><b>WinRust รุ่นภาษาไทย</b> · <a href="https://github.com/Wave879/WinRust/blob/feature/thai-ui/README.th.md">อ่านคู่มือภาษาไทย</a> · <a href="https://github.com/Wave879/WinRust/tree/feature/thai-ui">เปิดซอร์สโค้ดรุ่นไทย</a></p>
 
+<p align="center"><a href="https://github.com/Wave879/WinRust/blob/main/SUPPORT-TH.md"><b>❤️ สนับสนุน WinRust รุ่นภาษาไทย</b></a> · <sub>ขณะนี้ยังไม่เปิดรับเงิน</sub></p>
+
 > **มองหา WinRust ภาษาไทยอยู่ใช่ไหม?** เลือกสาขา [`feature/thai-ui`](https://github.com/Wave879/WinRust/tree/feature/thai-ui) ซึ่งพัฒนาต่อจาก v0.9.0 ใช้เมนูภาษาไทย เปิดไลบรารี **SharePoint** ที่ซิงก์ผ่าน OneDrive จากแถบด้านซ้าย และดูโควตา **Google Drive** เมื่อจับคู่บัญชีกับไดรฟ์ได้
 >
 > [ดูภาพและวิธีเปิดภาษาไทย](https://github.com/Wave879/WinRust/blob/feature/thai-ui/README.th.md#thai) · [ฟีเจอร์และแป้นลัดน่าลอง](https://github.com/Wave879/WinRust/blob/feature/thai-ui/README.th.md#tips) · [สร้างโปรแกรมรุ่นไทย](https://github.com/Wave879/WinRust/blob/feature/thai-ui/README.th.md#build)
