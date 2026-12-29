@@ -2,6 +2,7 @@
 use super::*;
 use super::nav_pins::NAV;
 use std::cell::{Cell, RefCell};
+mod google_drive;
 
 /// The installed Linux distributions, from the registry: asking the \\wsl.localhost share would start them.
 pub(crate) fn wsl_distros() -> Vec<String> {
@@ -28,6 +29,7 @@ thread_local! { pub(crate) static DRIVES: RefCell<Vec<Drive>> = const { RefCell:
 pub(crate) fn drive_inventory() -> Vec<Drive> {
     use windows_sys::Win32::Storage::FileSystem::{GetDriveTypeW, GetLogicalDrives, GetVolumeInformationW};
     let mut drives = Vec::new();
+    let mut google = Vec::new();
     unsafe {
         let mask = GetLogicalDrives();
         for i in 0..26u32 {
@@ -49,7 +51,10 @@ pub(crate) fn drive_inventory() -> Vec<Drive> {
             if icon != SIID_DRIVENET && GetVolumeInformationW(path.as_ptr(), label.as_mut_ptr(), label.len() as u32,
                 ptr::null_mut(), ptr::null_mut(), ptr::null_mut(), ptr::null_mut(), 0) != 0
             {
-                cap = capacity(&root);
+                cap = windows_capacity(&root);
+                if icon == SIID_DRIVEFIXED && wstr(label.as_ptr()).eq_ignore_ascii_case("Google Drive") {
+                    google.push(letter);
+                }
             }
             let mut label = wstr(label.as_ptr());
             if icon == SIID_DRIVENET {
@@ -69,11 +74,15 @@ pub(crate) fn drive_inventory() -> Vec<Drive> {
             drives.push(Drive { root, title: format!("{name} ({letter}:)"), kind, cap, icon, sys });
         }
     }
+    google_drive::select(&google);
+    for d in &mut drives {
+        if d.cap.is_some() && let Some(quota) = google_drive::cached(&d.root) { d.cap = Some(quota); }
+    }
     drives
 }
 
 /// (free, total) bytes of the drive with root `root`; None when Windows cannot tell.
-fn capacity(root: &str) -> Option<(u64, u64)> {
+fn windows_capacity(root: &str) -> Option<(u64, u64)> {
     use windows_sys::Win32::Storage::FileSystem::GetDiskFreeSpaceExW;
     let (mut free, mut total) = (0u64, 0u64);
     let ok = unsafe { GetDiskFreeSpaceExW(w(root).as_ptr(), &mut free, &mut total, ptr::null_mut()) };
@@ -103,6 +112,8 @@ fn update_capacity(drives: &mut [Drive], read: impl Fn(&str) -> Option<(u64, u64
 /// Free space moves while the window is open (#1746): reads it again for the drive rows and the left pane.
 /// True if something changed, so that the caller repaints the list.
 pub(crate) fn refresh_capacity() -> bool {
+    google_drive::poll();
+    let capacity = |root: &str| google_drive::cached(root).or_else(|| windows_capacity(root));
     if !DRIVES.with_borrow_mut(|drives| update_capacity(drives, capacity)) { return false; }
     NAV.with_borrow_mut(|nav| {
         for it in nav.iter_mut().filter(|it| it.cap.is_some()) {
